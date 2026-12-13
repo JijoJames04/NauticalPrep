@@ -77,26 +77,32 @@
 }
 
 @layer base {
-  html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
-  body { font-family: var(--font-sans); font-size: var(--text-base); line-height: 1.55; min-height: 100dvh; }
+  html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; overflow-x: clip; }
+  body { font-family: var(--font-sans); font-size: var(--text-base); line-height: 1.55; min-height: 100dvh; overflow-x: clip; }
   :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; border-radius: 4px; }
   button { cursor: pointer; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
 }
 
 @layer components {
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+  .shell { margin-inline: auto; width: 100%; max-width: 90rem; padding-inline: clamp(1rem, 2.5vw, 2rem); }
+  .auto-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+  .auto-grid-fit { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+  .chip-strip { scrollbar-width: none; -ms-overflow-style: none; }
+  .chip-strip::-webkit-scrollbar { display: none; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; min-width: 0; }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: .5rem 1.1rem; border-radius: .75rem; font-weight: 600; border: 1px solid var(--border); background: var(--surface); color: var(--text); transition: background .15s, border-color .15s; }
   .btn:hover { background: var(--surface-2); }
   .btn-primary { background: var(--brand); color: var(--brand-contrast); border-color: var(--brand); }
   .btn-primary:hover { background: var(--brand); filter: brightness(1.12); }
   .btn:disabled { opacity: .5; cursor: not-allowed; }
-  .chip { display: inline-flex; align-items: center; gap: .35rem; border-radius: 999px; padding: .15rem .65rem; font-size: var(--text-sm); font-weight: 600; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+  .chip { display: inline-flex; align-items: center; gap: .35rem; border-radius: 999px; padding: .15rem .65rem; font-size: var(--text-sm); font-weight: 600; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); max-width: 100%; }
   .num { font-variant-numeric: tabular-nums; }
   /* Math: long equations scroll inside their own block, never the page. */
+  .math-text { min-width: 0; overflow-wrap: break-word; }
   .math-block { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: .25rem 0; }
   .math-block .katex-display { margin: .25rem 0; }
-  .katex { font-size: 1.08em; }
+  .katex { font-size: 1.08em; max-width: 100%; }
 }
 
 /* Single-column grids must not grow to fit nowrap children (chip rows, tables, math). */

@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue';
 import MathText from '@features/math/MathText.vue';
 import RouteMap from '@features/navigation/RouteMap.vue';
+import { formatCompany } from '@shared/lib/format';
 import type { Interview } from '@shared/types/schemas';
 
 type Item = Omit<Interview, 'review' | 'route'> & { reviewed: boolean; route?: import('@shared/types/schemas').PublicRoute };
@@ -45,16 +46,24 @@ const toggleOpen = (id: string) => {
 };
 
 const companies = computed(() => [...new Set(props.items.map((i) => i.company).filter((c): c is string => Boolean(c)))].sort());
-const label = (c: string) => c.replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase());
+const label = formatCompany;
 const rank = { often: 0, sometimes: 1, rarely: 2 } as const;
+const indexedItems = computed(() =>
+  [...props.items]
+    .sort((a, b) => rank[a.asked] - rank[b.asked] || a.id.localeCompare(b.id))
+    .map((item) => ({ item, hay: `${item.question} ${item.answer} ${item.tags.join(' ')}`.toLowerCase() })),
+);
+const categoryCounts = computed(() => {
+  const counts: Record<string, number> = {};
+  for (const it of props.items) counts[it.category] = (counts[it.category] ?? 0) + 1;
+  return counts;
+});
 const shown = computed(() => {
   const term = q.value.trim().toLowerCase();
-  return props.items
-    .filter((i) => (!category.value || i.category === category.value) && (!company.value || i.company === company.value))
-    .filter((i) => !term || `${i.question} ${i.answer} ${i.tags.join(' ')}`.toLowerCase().includes(term))
-    .sort((a, b) => rank[a.asked] - rank[b.asked] || a.id.localeCompare(b.id));
+  return indexedItems.value
+    .filter(({ item, hay }) => (!category.value || item.category === category.value) && (!company.value || item.company === company.value) && (!term || hay.includes(term)))
+    .map(({ item }) => item);
 });
-const countIn = (c: string) => props.items.filter((i) => i.category === c).length;
 const paragraphs = (t: string) => t.split(/\n{2,}/).map((p) => p.split('\n'));
 const isBullet = (l: string) => /^\s*[-*]\s+/.test(l);
 const bullet = (l: string) => l.replace(/^\s*[-*]\s+/, '');
@@ -64,28 +73,28 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
 
 <template>
   <section class="grid gap-4">
-    <div class="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto_auto] sm:items-end">
-      <label class="grid gap-1 text-sm">
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_auto_auto] lg:items-end">
+      <label class="grid min-w-0 gap-1 text-sm sm:col-span-2 lg:col-span-1">
         <span class="text-muted">Search questions and answers</span>
-        <input v-model="q" type="search" class="min-h-11 rounded-lg border border-line bg-surface px-3" placeholder="e.g. EEXI, free surface, Rule 15" />
+        <input v-model="q" type="search" class="min-h-11 w-full rounded-lg border border-line bg-surface px-3" placeholder="e.g. EEXI, free surface, Rule 15" />
       </label>
-      <label class="grid gap-1 text-sm">
+      <label class="grid min-w-0 gap-1 text-sm">
         <span class="text-muted">Company</span>
-        <select v-model="company" class="min-h-11 rounded-lg border border-line bg-surface px-2">
+        <select v-model="company" class="min-h-11 w-full rounded-lg border border-line bg-surface px-2">
           <option value="">Any</option>
           <option v-for="c in companies" :key="c" :value="c">{{ label(c) }}</option>
         </select>
       </label>
       <label class="flex min-h-11 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-sm">
-        <input v-model="practice" type="checkbox" class="size-4" />
+        <input v-model="practice" type="checkbox" class="size-4 shrink-0" />
         Practice mode (answers hidden)
       </label>
     </div>
 
-    <div class="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label="Filter by category">
+    <div class="chip-strip -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap" role="group" aria-label="Filter by category">
       <button type="button" class="chip min-h-9 shrink-0" :class="!category ? '!border-accent !bg-accent-soft !text-ink' : ''" :aria-pressed="!category" @click="category = ''">All <span class="num">{{ items.length }}</span></button>
       <button v-for="c in categories" :key="c" type="button" class="chip min-h-9 shrink-0" :class="category === c ? '!border-accent !bg-accent-soft !text-ink' : ''" :aria-pressed="category === c" @click="category = category === c ? '' : c">
-        {{ c }} <span class="num">{{ countIn(c) }}</span>
+        {{ c }} <span class="num">{{ categoryCounts[c] ?? 0 }}</span>
       </button>
     </div>
 
@@ -114,8 +123,8 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
           </div>
         </div>
 
-        <div v-if="open.has(it.id)" :id="`a-${it.id}`" class="grid gap-4 border-t border-line p-4">
-          <section aria-label="Model answer" class="grid max-w-prose gap-2">
+        <div v-if="open.has(it.id)" :id="`a-${it.id}`" class="grid min-w-0 gap-4 border-t border-line p-4">
+          <section aria-label="Model answer" class="grid min-w-0 max-w-prose gap-2">
             <h3 class="font-bold">Model answer</h3>
             <template v-for="(p, pi) in paragraphs(it.answer)" :key="pi">
               <ul v-if="p.every(isBullet)" class="grid list-disc gap-1 ps-5">
@@ -124,7 +133,7 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
               <p v-else><MathText :text="p.join(' ')" /></p>
             </template>
           </section>
-          <RouteMap v-if="it.route" :route="it.route" :reveal="true" class="max-w-3xl" />
+          <RouteMap v-if="it.route" :route="it.route" :reveal="true" class="min-w-0 max-w-3xl" />
           <section aria-label="Key points" class="rounded-xl border-2 border-accent bg-accent-soft p-3">
             <h3 class="font-bold">What the examiner listens for</h3>
             <ul class="mt-1 grid list-disc gap-1 ps-5">

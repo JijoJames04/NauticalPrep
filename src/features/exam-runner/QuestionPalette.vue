@@ -14,7 +14,7 @@ const emit = defineEmits<{ go: [index: number] }>();
 const groups = computed(() => {
   let offset = 0;
   return props.set.sections.map((s) => {
-    const g = { name: s.name, items: s.ids.map((id, i) => ({ id, index: offset + i })) };
+    const g = { name: s.name, items: s.ids.map((id, i) => ({ id, index: offset + i, state: props.stateOf(id) })) };
     offset += s.ids.length;
     return g;
   });
@@ -45,10 +45,10 @@ const legend: { state: PaletteState; text: string }[] = [
 
 <template>
   <div class="grid gap-4">
-    <dl class="num grid grid-cols-3 gap-2 text-center text-sm">
-      <div class="rounded-lg bg-good-soft p-2"><dt class="text-good">Answered</dt><dd class="text-lg font-bold">{{ counts.answered }}</dd></div>
-      <div class="rounded-lg bg-bad-soft p-2"><dt class="text-bad">Left</dt><dd class="text-lg font-bold">{{ counts.unanswered }}</dd></div>
-      <div class="rounded-lg bg-mark-soft p-2"><dt class="text-mark">Marked</dt><dd class="text-lg font-bold">{{ counts.marked }}</dd></div>
+    <dl class="num grid grid-cols-[repeat(auto-fit,minmax(5rem,1fr))] gap-2 text-center text-xs sm:text-sm">
+      <div class="min-w-0 rounded-lg bg-good-soft p-1.5 sm:p-2"><dt class="text-good">Answered</dt><dd class="text-lg font-bold">{{ counts.answered }}</dd></div>
+      <div class="min-w-0 rounded-lg bg-bad-soft p-1.5 sm:p-2"><dt class="text-bad">Left</dt><dd class="text-lg font-bold">{{ counts.unanswered }}</dd></div>
+      <div class="min-w-0 rounded-lg bg-mark-soft p-1.5 sm:p-2"><dt class="text-mark">Marked</dt><dd class="text-lg font-bold">{{ counts.marked }}</dd></div>
     </dl>
 
     <section v-for="g in groups" :key="g.name" :aria-label="g.name">
@@ -59,14 +59,14 @@ const legend: { state: PaletteState; text: string }[] = [
           :key="item.id"
           type="button"
           class="num relative flex min-h-11 min-w-11 items-center justify-center rounded-lg border-2 text-sm font-bold"
-          :class="[look[stateOf(item.id)], item.index === current ? 'ring-2 ring-accent ring-offset-2 ring-offset-surface' : '']"
-          :aria-label="`Question ${item.index + 1}, ${label[stateOf(item.id)]}`"
+          :class="[look[item.state], item.index === current ? 'ring-2 ring-accent ring-offset-2 ring-offset-surface' : '']"
+          :aria-label="`Question ${item.index + 1}, ${label[item.state]}`"
           :aria-current="item.index === current ? 'true' : undefined"
           @click="emit('go', item.index)"
         >
           {{ item.index + 1 }}
-          <span v-if="stateOf(item.id) === 'answered'" class="absolute right-0.5 top-0 text-[10px]" aria-hidden="true">✓</span>
-          <span v-else-if="stateOf(item.id) === 'marked' || stateOf(item.id) === 'answered-marked'" class="absolute right-0.5 top-0 text-[10px]" aria-hidden="true">⚑</span>
+          <span v-if="item.state === 'answered'" class="absolute right-0.5 top-0 text-[10px]" aria-hidden="true">✓</span>
+          <span v-else-if="item.state === 'marked' || item.state === 'answered-marked'" class="absolute right-0.5 top-0 text-[10px]" aria-hidden="true">⚑</span>
         </button>
       </div>
     </section>

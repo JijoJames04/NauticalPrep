@@ -25,10 +25,10 @@ watch(
   <dialog ref="el" class="m-auto w-[min(32rem,calc(100vw-2rem))] rounded-2xl border border-line bg-surface p-0 text-ink backdrop:bg-black/50" @cancel.prevent="!submitting && emit('cancel')">
     <div class="grid gap-4 p-5 sm:p-6">
       <h2 class="text-xl font-bold">Submit this test?</h2>
-      <dl class="num grid grid-cols-3 gap-2 text-center">
-        <div class="rounded-lg bg-good-soft p-2"><dt class="text-sm text-good">Answered</dt><dd class="text-2xl font-bold">{{ counts.answered }}</dd></div>
-        <div class="rounded-lg bg-bad-soft p-2"><dt class="text-sm text-bad">Unanswered</dt><dd class="text-2xl font-bold">{{ counts.unanswered }}</dd></div>
-        <div class="rounded-lg bg-mark-soft p-2"><dt class="text-sm text-mark">Marked</dt><dd class="text-2xl font-bold">{{ counts.marked }}</dd></div>
+      <dl class="num grid grid-cols-[repeat(auto-fit,minmax(5.5rem,1fr))] gap-2 text-center">
+        <div class="min-w-0 rounded-lg bg-good-soft p-2"><dt class="text-xs text-good sm:text-sm">Answered</dt><dd class="text-xl font-bold sm:text-2xl">{{ counts.answered }}</dd></div>
+        <div class="min-w-0 rounded-lg bg-bad-soft p-2"><dt class="text-xs text-bad sm:text-sm">Unanswered</dt><dd class="text-xl font-bold sm:text-2xl">{{ counts.unanswered }}</dd></div>
+        <div class="min-w-0 rounded-lg bg-mark-soft p-2"><dt class="text-xs text-mark sm:text-sm">Marked</dt><dd class="text-xl font-bold sm:text-2xl">{{ counts.marked }}</dd></div>
       </dl>
       <p class="text-sm text-muted">
         Unanswered questions score 0.<span v-if="negative > 0"> Each wrong answer costs {{ negative }} mark{{ negative === 1 ? '' : 's' }}.</span>

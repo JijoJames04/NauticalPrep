@@ -26,7 +26,15 @@ const filtered = computed(() =>
     return r.status === filter.value;
   }),
 );
-const count = (f: Filter) => rows.value.filter(({ r }) => (f === 'all' ? true : f === 'marked' ? r.marked : f === 'slow' ? r.timeSpent > r.idealSeconds * 1.5 : r.status === f)).length;
+const filterCounts = computed<Record<Filter, number>>(() => {
+  const counts: Record<Filter, number> = { all: rows.value.length, wrong: 0, unattempted: 0, correct: 0, marked: 0, slow: 0 };
+  for (const { r } of rows.value) {
+    counts[r.status]++;
+    if (r.marked) counts.marked++;
+    if (r.timeSpent > r.idealSeconds * 1.5) counts.slow++;
+  }
+  return counts;
+});
 const filters: { key: Filter; label: string }[] = [
   { key: 'all', label: 'All' },
   { key: 'wrong', label: 'Wrong' },
@@ -37,7 +45,12 @@ const filters: { key: Filter; label: string }[] = [
 ];
 const tone = { correct: 'border-good bg-good-soft text-good', wrong: 'border-bad bg-bad-soft text-bad', unattempted: 'border-line bg-surface-2 text-muted' } as const;
 const word = { correct: 'Correct', wrong: 'Wrong', unattempted: 'Not attempted' } as const;
-const toggle = (id: string) => (open.value.has(id) ? open.value.delete(id) : open.value.add(id), (open.value = new Set(open.value)));
+const toggle = (id: string) => {
+  const s = new Set(open.value);
+  if (s.has(id)) s.delete(id);
+  else s.add(id);
+  open.value = s;
+};
 const sign = (n: number) => (n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : '0');
 const jump = (id: string) => {
   open.value = new Set(open.value).add(id);
@@ -50,9 +63,9 @@ const jump = (id: string) => {
     <h2 id="review-h" class="text-[length:var(--text-xl)] font-extrabold">Review every question</h2>
 
     <div class="flex flex-wrap items-center gap-2">
-      <div class="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label="Filter questions">
-        <button v-for="f in filters" :key="f.key" type="button" class="chip shrink-0 min-h-9" :class="filter === f.key ? '!border-accent !bg-accent-soft !text-ink' : ''" :aria-pressed="filter === f.key" @click="filter = f.key">
-          {{ f.label }} <span class="num">{{ count(f.key) }}</span>
+      <div class="chip-strip -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap" role="group" aria-label="Filter questions">
+        <button v-for="f in filters" :key="f.key" type="button" class="chip min-h-9 shrink-0" :class="filter === f.key ? '!border-accent !bg-accent-soft !text-ink' : ''" :aria-pressed="filter === f.key" @click="filter = f.key">
+          {{ f.label }} <span class="num">{{ filterCounts[f.key] }}</span>
         </button>
       </div>
       <label class="ms-auto flex items-center gap-2 text-sm">
@@ -83,19 +96,19 @@ const jump = (id: string) => {
             <span aria-hidden="true">{{ open.has(r.id) ? '▴' : '▾' }}</span>
           </button>
 
-          <div v-if="open.has(r.id) && sol" class="grid gap-4 border-t border-line p-4">
+          <div v-if="open.has(r.id) && sol" class="grid min-w-0 gap-4 border-t border-line p-4">
             <div class="max-w-prose"><MathText :text="q.text" as="div" /></div>
-            <div v-if="q.figure || q.route" class="grid max-w-3xl gap-3">
+            <div v-if="q.figure || q.route" class="grid min-w-0 max-w-3xl gap-3">
               <QuestionFigure v-if="q.figure" :figure="q.figure" />
               <RouteMap v-if="q.route" :route="q.route" :reveal="true" />
             </div>
 
             <ul class="grid gap-2">
-              <li v-for="(opt, i) in q.options" :key="i" class="flex items-start gap-3 rounded-xl border-2 p-3" :class="i === sol.answer ? 'border-good bg-good-soft' : i === r.selected ? 'border-bad bg-bad-soft' : 'border-line'">
+              <li v-for="(opt, i) in q.options" :key="i" class="flex flex-wrap items-start gap-2 rounded-xl border-2 p-3 sm:flex-nowrap sm:gap-3" :class="i === sol.answer ? 'border-good bg-good-soft' : i === r.selected ? 'border-bad bg-bad-soft' : 'border-line'">
                 <span class="grid size-7 shrink-0 place-items-center rounded-full border-2 text-xs font-bold" aria-hidden="true">{{ letters[i] }}</span>
                 <span class="min-w-0 flex-1 break-words"><MathText :text="opt" /></span>
-                <span v-if="i === sol.answer" class="chip shrink-0 !border-good !text-good">✓ Correct answer</span>
-                <span v-else-if="i === r.selected" class="chip shrink-0 !border-bad !text-bad">✗ Your answer</span>
+                <span v-if="i === sol.answer" class="chip ms-auto shrink-0 !border-good !text-good">✓ Correct answer</span>
+                <span v-else-if="i === r.selected" class="chip ms-auto shrink-0 !border-bad !text-bad">✗ Your answer</span>
               </li>
             </ul>
             <p v-if="r.status === 'unattempted'" class="text-sm text-muted">You did not answer this question.</p>
@@ -113,7 +126,7 @@ const jump = (id: string) => {
             </section>
 
             <aside v-if="sol.shortcut" class="rounded-xl border-2 border-accent bg-accent-soft p-3" aria-label="Faster method">
-              <p class="font-bold">⚡ Faster method <span v-if="sol.shortcut.timeSavedSeconds" class="num font-normal text-muted">· saves about {{ sol.shortcut.timeSavedSeconds }} s</span></p>
+              <p class="font-bold">⚡ Faster method <span v-if="sol.shortcut.timeSavedSeconds" class="num inline-block whitespace-nowrap font-normal text-muted">· saves about {{ sol.shortcut.timeSavedSeconds }} s</span></p>
               <p class="mt-1"><MathText :text="sol.shortcut.explain" /></p>
               <div v-if="sol.shortcut.math"><MathText :text="`$$${sol.shortcut.math}$$`" as="div" /></div>
             </aside>

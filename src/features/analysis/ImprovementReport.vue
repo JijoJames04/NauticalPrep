@@ -26,7 +26,7 @@ const pct = (n: number) => `${Math.round(n * 100)}%`;
       </li>
     </ol>
 
-    <div v-if="report.insights.length" class="grid gap-3 md:grid-cols-2">
+    <div v-if="report.insights.length" class="auto-grid-fit">
       <article v-for="ins in report.insights" :key="ins.title" class="card p-4">
         <h3 class="font-bold">{{ ins.title }}</h3>
         <p class="mt-1 text-sm text-muted">{{ ins.detail }}</p>

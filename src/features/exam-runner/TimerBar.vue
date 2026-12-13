@@ -44,7 +44,7 @@ const announce = computed(() => {
 </script>
 
 <template>
-  <div class="num rounded-xl border px-3 py-1.5 font-mono text-lg font-bold leading-none" :class="low ? 'border-bad bg-bad-soft text-bad' : 'border-line bg-surface text-ink'" role="timer" aria-label="Time remaining">
+  <div class="num rounded-xl border px-2.5 py-1.5 font-mono text-base font-bold leading-none sm:px-3 sm:text-lg" :class="low ? 'border-bad bg-bad-soft text-bad' : 'border-line bg-surface text-ink'" role="timer" aria-label="Time remaining">
     <span aria-hidden="true">⏱ </span>{{ text }}
     <span class="sr-only" aria-live="polite">{{ announce }}</span>
   </div>

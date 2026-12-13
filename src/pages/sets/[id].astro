@@ -13,8 +13,8 @@ const m = set.marking;
 ---
 
 <BaseLayout title={`${set.title} | NauticalPrep`} description={set.description} active="tests">
-  <main class="mx-auto grid max-w-[1000px] gap-6 px-4 py-8 md:grid-cols-[minmax(0,1fr)_20rem]">
-    <div class="grid content-start gap-5">
+  <main class="mx-auto grid max-w-[76rem] gap-6 px-4 py-6 sm:px-6 sm:py-8 md:grid-cols-[minmax(0,1fr)_minmax(18rem,22rem)] lg:px-8">
+    <div class="grid min-w-0 content-start gap-5">
       <div class="grid gap-2">
         <a href="/" class="text-sm font-semibold text-muted hover:underline">← All tests</a>
         <h1 class="text-[length:var(--text-2xl)] font-extrabold leading-tight">{set.title}</h1>
@@ -34,7 +34,7 @@ const m = set.marking;
       <section class="card grid gap-3 p-5" aria-labelledby="sc">
         <h2 id="sc" class="font-bold">Sections</h2>
         <ul class="num grid gap-1.5">
-          {set.sectionCounts.map((s) => <li class="flex justify-between border-b border-line pb-1.5 last:border-0"><span>{s.name}</span><strong>{s.count} questions</strong></li>)}
+          {set.sectionCounts.map((s) => <li class="flex flex-wrap justify-between gap-2 border-b border-line pb-1.5 last:border-0"><span>{s.name}</span><strong>{s.count} questions</strong></li>)}
         </ul>
         {set.partial && <p class="text-sm text-muted">This is a short set ({set.questionCount} questions). The clock is shortened in proportion to the full {exam?.totalQuestions}-question exam.</p>}
       </section>

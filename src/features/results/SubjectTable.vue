@@ -1,15 +1,16 @@
 <script setup lang="ts">
 import type { SectionScore, Tally } from '@features/scoring/scoring';
 import { formatSeconds } from '@features/analysis/analysis';
+import { formatMarks } from '@shared/lib/format';
 
 defineProps<{ sections: SectionScore[]; overall: Tally }>();
 const pct = (n: number) => `${Math.round(n * 100)}%`;
-const marks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0$/, ''));
+const marks = formatMarks;
 </script>
 
 <template>
-  <!-- Desktop / tablet: table -->
-  <div class="card hidden overflow-x-auto md:block">
+  <!-- Desktop: full table -->
+  <div class="card hidden overflow-x-auto lg:block">
     <table class="num w-full min-w-[40rem] text-left text-sm">
       <caption class="sr-only">Subject-wise marks</caption>
       <thead class="bg-surface-2 text-muted">
@@ -54,8 +55,8 @@ const marks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).rep
     </table>
   </div>
 
-  <!-- Phone: one card per subject -->
-  <ul class="grid gap-3 md:hidden" aria-label="Subject-wise marks">
+  <!-- Phone & tablet: responsive cards per subject -->
+  <ul class="grid gap-3 sm:grid-cols-2 lg:hidden" aria-label="Subject-wise marks">
     <li v-for="s in sections" :key="s.name" class="card num p-4">
       <div class="flex items-baseline justify-between gap-2">
         <h3 class="font-bold">{{ s.name }}</h3>
@@ -67,7 +68,7 @@ const marks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).rep
       </p>
       <p v-if="s.negativeMarks" class="text-sm text-muted">Lost {{ marks(s.negativeMarks) }} to negative marking · {{ formatSeconds(s.timeSpent) }}</p>
     </li>
-    <li class="card num flex items-baseline justify-between bg-surface-2 p-4 font-bold">
+    <li class="card num flex items-baseline justify-between bg-surface-2 p-4 font-bold sm:col-span-2">
       <span>Total</span><span class="text-lg">{{ marks(overall.score) }} <span class="text-sm font-normal text-muted">/ {{ marks(overall.max) }}</span></span>
     </li>
   </ul>

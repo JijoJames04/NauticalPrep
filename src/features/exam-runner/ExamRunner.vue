@@ -102,8 +102,8 @@ onBeforeUnmount(() => {
     <a class="btn btn-primary" href="/">Back to tests</a>
   </div>
 
-  <div v-else-if="store.set && store.attempt && q" class="mx-auto grid max-w-[1440px] grid-cols-[minmax(0,1fr)] gap-4 px-4 pb-28 pt-3 lg:grid-cols-[minmax(0,1fr)_21rem] lg:pb-6">
-    <header class="sticky top-0 z-20 -mx-4 col-span-full flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-surface/95 px-4 py-2 backdrop-blur">
+  <div v-else-if="store.set && store.attempt && q" class="mx-auto grid max-w-[96rem] grid-cols-[minmax(0,1fr)] gap-3 px-4 pb-32 pt-3 sm:gap-4 sm:px-6 sm:pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,22rem)] lg:px-8 lg:pb-6">
+    <header class="sticky top-0 z-20 -mx-4 col-span-full flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-surface/95 px-4 py-2 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
       <div class="min-w-0 basis-full sm:basis-0 sm:flex-1">
         <h1 class="truncate text-base font-bold">{{ store.set.title }}</h1>
         <p class="num text-xs text-muted">Marking +{{ store.set.marking.correct }} / −{{ store.set.marking.negative }} · {{ store.counts.answered }}/{{ store.counts.total }} answered</p>
@@ -111,7 +111,7 @@ onBeforeUnmount(() => {
       <TimerBar :ends-at="store.attempt.endsAt" @expire="doSubmit" />
       <button class="btn lg:hidden" type="button" @click="openPalette">Questions</button>
       <button class="btn btn-primary" type="button" @click="showSubmit = true">Submit</button>
-      <nav class="-mb-1 flex w-full gap-2 overflow-x-auto pb-1" aria-label="Sections">
+      <nav class="chip-strip -mb-1 flex w-full gap-2 overflow-x-auto pb-1 sm:flex-wrap" aria-label="Sections">
         <button
           v-for="(start, name) in store.sectionStart"
           :key="name"

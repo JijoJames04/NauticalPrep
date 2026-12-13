@@ -10,30 +10,30 @@ const letters = ['A', 'B', 'C', 'D'];
 </script>
 
 <template>
-  <article class="card p-4 sm:p-6" :aria-label="`Question ${number} of ${total}`">
-    <header class="mb-4 flex flex-wrap items-center gap-2">
+  <article class="card p-3.5 sm:p-6" :aria-label="`Question ${number} of ${total}`">
+    <header class="mb-2.5 flex flex-wrap items-center gap-2 sm:mb-4">
       <span class="num text-sm font-semibold text-muted">Question {{ number }} of {{ total }}</span>
       <span class="chip">{{ question.section }}</span>
       <span v-if="marked" class="chip border-mark bg-mark-soft text-mark">Marked for review</span>
     </header>
 
-    <div class="mb-5 max-w-prose text-[length:var(--text-lg)] leading-relaxed">
+    <div class="mb-3.5 min-w-0 max-w-prose text-[length:var(--text-lg)] leading-relaxed sm:mb-5">
       <MathText :text="question.text" as="div" />
     </div>
 
-    <div v-if="question.figure || question.route" class="mb-5 grid max-w-3xl gap-3">
+    <div v-if="question.figure || question.route" class="mb-4 grid min-w-0 max-w-3xl gap-3 sm:mb-5">
       <QuestionFigure v-if="question.figure" :figure="question.figure" />
       <RouteMap v-if="question.route" :key="question.id" :route="question.route" :reveal="false" />
     </div>
 
-    <div role="radiogroup" :aria-label="`Answer options for question ${number}`" class="grid gap-3">
+    <div role="radiogroup" :aria-label="`Answer options for question ${number}`" class="grid gap-2 sm:gap-3">
       <button
         v-for="(opt, i) in question.options"
         :key="i"
         type="button"
         role="radio"
         :aria-checked="selected === i"
-        class="flex min-h-14 w-full items-center gap-3 rounded-xl border-2 p-3 text-left transition-colors"
+        class="flex min-h-12 w-full items-center gap-3 rounded-xl border-2 p-2.5 text-left transition-colors sm:min-h-14 sm:p-3"
         :class="selected === i ? 'border-accent bg-accent-soft' : 'border-line bg-surface hover:bg-surface-2'"
         @click="emit('select', i)"
       >

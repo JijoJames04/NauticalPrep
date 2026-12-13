@@ -3,6 +3,7 @@ import { computed, onMounted, ref } from 'vue';
 import { formatSeconds } from '@features/analysis/analysis';
 import { listAttempts } from '@features/exam-runner/attempt';
 import type { HistoryEntry } from '@features/results/types';
+import { formatMarks } from '@shared/lib/format';
 import { listHistory } from './history';
 
 const entries = ref<HistoryEntry[]>([]);
@@ -33,7 +34,7 @@ const spark = computed(() => {
   const hi = Math.max(...pts, 100);
   return pts.map((p, i) => `${(i / (pts.length - 1)) * 100},${40 - ((p - lo) / (hi - lo || 1)) * 36 - 2}`).join(' ');
 });
-const marks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0$/, ''));
+const marks = formatMarks;
 const date = (t: number) => new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
 </script>
 
@@ -54,10 +55,10 @@ const date = (t: number) => new Date(t).toLocaleDateString(undefined, { day: 'nu
     </div>
 
     <template v-else>
-      <dl class="num grid grid-cols-3 gap-3">
-        <div class="card p-4"><dt class="text-sm text-muted">Tests taken</dt><dd class="text-2xl font-extrabold">{{ stats.n }}</dd></div>
-        <div class="card p-4"><dt class="text-sm text-muted">Best</dt><dd class="text-2xl font-extrabold">{{ stats.best.toFixed(1) }}%</dd></div>
-        <div class="card p-4"><dt class="text-sm text-muted">Average</dt><dd class="text-2xl font-extrabold">{{ stats.avg.toFixed(1) }}%</dd></div>
+      <dl class="num grid grid-cols-[repeat(auto-fit,minmax(6.5rem,1fr))] gap-2 sm:gap-3">
+        <div class="card p-3 sm:p-4"><dt class="text-xs text-muted sm:text-sm">Tests taken</dt><dd class="text-xl font-extrabold sm:text-2xl">{{ stats.n }}</dd></div>
+        <div class="card p-3 sm:p-4"><dt class="text-xs text-muted sm:text-sm">Best</dt><dd class="text-xl font-extrabold sm:text-2xl">{{ stats.best.toFixed(1) }}%</dd></div>
+        <div class="card p-3 sm:p-4"><dt class="text-xs text-muted sm:text-sm">Average</dt><dd class="text-xl font-extrabold sm:text-2xl">{{ stats.avg.toFixed(1) }}%</dd></div>
       </dl>
 
       <figure v-if="spark" class="card p-4">
@@ -65,12 +66,12 @@ const date = (t: number) => new Date(t).toLocaleDateString(undefined, { day: 'nu
         <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="h-24 w-full" role="img" aria-label="Score trend"><polyline :points="spark" fill="none" stroke="var(--accent)" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round" /></svg>
       </figure>
 
-      <label v-if="exams.length > 1" class="flex items-center gap-2 text-sm"><span class="text-muted">Exam</span>
-        <select v-model="exam" class="min-h-10 rounded-lg border border-line bg-surface px-2"><option value="">All exams</option><option v-for="e in exams" :key="e" :value="e">{{ e }}</option></select>
+      <label v-if="exams.length > 1" class="flex flex-wrap items-center gap-2 text-sm"><span class="text-muted">Exam</span>
+        <select v-model="exam" class="min-h-10 max-w-full rounded-lg border border-line bg-surface px-2"><option value="">All exams</option><option v-for="e in exams" :key="e" :value="e">{{ e }}</option></select>
       </label>
 
       <ul class="grid gap-3">
-        <li v-for="e in shown" :key="e.id" class="card grid gap-3 p-4 lg:grid-cols-[1fr_auto] lg:items-center">
+        <li v-for="e in shown" :key="e.id" class="card grid gap-3 p-4 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
           <div class="grid gap-1">
             <p class="font-bold">{{ e.title }}</p>
             <p class="text-sm text-muted">{{ e.examName }}<template v-if="e.year"> · {{ e.year }}</template> · {{ date(e.submittedAt) }} · {{ formatSeconds(e.timeSpent) }}</p>

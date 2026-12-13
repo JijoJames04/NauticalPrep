@@ -30,15 +30,24 @@ onMounted(async () => {
   }
 });
 
-const landPath = computed(() =>
-  (land.value ?? [])
+const landPath = computed(() => {
+  const rings = land.value;
+  if (!rings?.length) return '';
+  const { x0, x1, y0, y1 } = view.value;
+  const invX = W / (x1 - x0);
+  const invY = H.value / (y1 - y0);
+  return rings
     .map((ring) => {
       let d = '';
-      for (let i = 0; i < ring.length; i += 2) d += `${i === 0 ? 'M' : 'L'}${sx(ring[i]!).toFixed(1)} ${sy(ring[i + 1]!).toFixed(1)}`;
+      for (let i = 0; i < ring.length; i += 2) {
+        const x = ((ring[i]! - x0) * invX).toFixed(1);
+        const y = ((y1 - mercY(ring[i + 1]!)) * invY).toFixed(1);
+        d += `${i === 0 ? 'M' : 'L'}${x} ${y}`;
+      }
       return `${d}Z`;
     })
-    .join(''),
-);
+    .join('');
+});
 
 const lonLines = computed(() => {
   const step = graticuleStep(view.value.x1 - view.value.x0);
@@ -117,8 +126,8 @@ const label = computed(() => `${props.route.title ?? 'Sea route'}: ${props.route
 </script>
 
 <template>
-  <figure class="grid gap-2" :aria-label="label">
-    <div class="overflow-hidden rounded-xl border border-line" style="background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface))">
+  <figure class="grid min-w-0 gap-2" :aria-label="label">
+    <div class="min-w-0 overflow-hidden rounded-xl border border-line" style="background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface))">
       <svg :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="label" class="block h-auto w-full" preserveAspectRatio="xMidYMid meet">
         <g stroke="var(--border)" stroke-width="1" opacity="0.7">
           <line v-for="l in lonLines" :key="`x${l.x}`" :x1="l.x" y1="0" :x2="l.x" :y2="H" />
