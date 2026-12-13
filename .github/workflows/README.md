@@ -5,10 +5,10 @@
 
 ## How it is made
 `ci.yml` has two jobs.
-1. **Verify** runs on every push to `main` and on every pull request: frozen install (`bun install --frozen-lockfile`, so `bun.lock` must be in step with `package.json`), the version guard (`scripts/check-versions.ts`: Astro 7, Cloudflare adapter 14), `bun run content:check`, `bun test` (including the answer-leak guard), `bun run typecheck` and `bun run build`.
+1. **Verify** runs on every push to `main` and on every pull request: frozen install (`bun install --frozen-lockfile`, so `bun.lock` must be in step with `package.json`), the version guard (`scripts/check-versions.ts`: Astro 7, Cloudflare adapter 14, Wrangler 4), `bun run content:check`, `bun test` (including the answer-leak guard), `bun run typecheck`, `bun run build` and `bunx wrangler deploy --dry-run`.
 2. **Deploy** runs only for a push to `main`, only after Verify passed. It builds again and runs `bunx wrangler deploy`; the adapter's build writes the redirect that points Wrangler at `dist/server/wrangler.json`, and the static assets go with it (`README.md` files are skipped by `public/.assetsignore`).
 
-The Bun version is pinned (`1.4.4`) so CI and a local machine behave the same. Action versions are pinned to a major version.
+CI uses the latest Bun (`bun-version: latest`) via `oven-sh/setup-bun@v2` and project-local Wrangler 4. Action versions are pinned to a major version.
 
 ## What to check
 - **One-time setup:** push the project to a GitHub repository whose default branch is `main`; in Cloudflare create an API token that may edit Workers; in the repository settings add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The Worker is named `nauticalprep` (`wrangler.jsonc`) and is created by the first deploy.

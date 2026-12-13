@@ -1,7 +1,7 @@
 # scripts
 
 ## What this folder is
-Command-line tools. `check-versions.ts` guards the major versions of Astro (7) and the Cloudflare adapter (14); `content/` holds the content commands.
+Command-line tools. `check-versions.ts` guards the major versions of Astro (7), the Cloudflare adapter (14) and Wrangler (4); `content/` holds the content commands.
 
 ## How it is made
 Run with Bun through the scripts in `package.json`: `content:check`, `content:build`, `content:stats`. They import the same Zod schemas as the website, so the checker and the site agree on what valid content is.

@@ -1,7 +1,7 @@
 name: CI
 
 # Every push and pull request must pass the same checks as a local "done":
-# frozen install, version guard, content check, tests, typecheck, build.
+# frozen install, version guard, content check, tests, typecheck, build, and Wrangler 4 dry run.
 # Only a push to main that passed those checks is deployed to Cloudflare.
 
 on:
@@ -24,9 +24,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version: latest
       - run: bun install --frozen-lockfile
-      - name: Version guard (Astro 7, Cloudflare adapter 14)
+      - name: Version guard (Astro 7, Cloudflare adapter 14, Wrangler 4)
         run: bun run scripts/check-versions.ts
       - name: Content check
         run: bun run content:check
@@ -36,6 +36,8 @@ jobs:
         run: bun run typecheck
       - name: Build
         run: bun run build
+      - name: Wrangler 4 deploy dry run
+        run: bunx wrangler deploy --dry-run
 
   deploy:
     name: Deploy to Cloudflare
@@ -47,11 +49,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version: latest
       - run: bun install --frozen-lockfile
       - name: Build
         run: bun run build
-      - name: Deploy
+      - name: Deploy with Wrangler 4
         run: bunx wrangler deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
