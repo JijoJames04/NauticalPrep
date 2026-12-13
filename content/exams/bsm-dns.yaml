@@ -1,0 +1,23 @@
+id: bsm-dns
+name: BSM DNS Sponsorship Test
+kind: sponsorship
+company: bsm
+durationMinutes: 60
+totalQuestions: 51
+sections:
+  - { name: Physics, count: 13 }
+  - { name: Chemistry, count: 13 }
+  - { name: Maths, count: 8 }
+  - { name: General Aptitude, count: 11 }
+  - { name: English, count: 6 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-26
+sourceUrl: https://www.bs-shipmanagement.com/
+notes: >-
+  Bernhard Schulte Shipmanagement's own test pattern was NOT found (a web search on 2026-11-26 returned no BSM notice). Everything here is a PLACEHOLDER
+  taken from the supplied past-year file (File 26): 51 distinct questions after merging repeats, the subject mix it shows (Class 9-10 science, basic
+  quantitative work, series, logical-inference passages), +1 per correct answer, no negative marking and a 60-minute duration. Replace all of it
+  when BSM publishes a pattern.

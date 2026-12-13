@@ -1,0 +1,17 @@
+id: tmi-dns-written-pyq-01
+exam: tmi-dns
+company: tmi
+type: paper
+title: "TMI DNS Written Past-Year Questions"
+description: "64 questions from a 71-question TMI (Tolani Maritime Institute) DNS written past-year file: physics, chemistry, maths and a little English. Several items had lost digits or symbols (R = 400 ohm, 5x + 12y = 13, 3a^b + 5, the 75 in an LPP constraint) and were restored with proof; others with no valid option were rebuilt. Q54 and Q58 are left out. Scored on the TMI basis (+1, no negative marking)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [TMIPYQ-Q001, TMIPYQ-Q002, TMIPYQ-Q003, TMIPYQ-Q004, TMIPYQ-Q005, TMIPYQ-Q006, TMIPYQ-Q007, TMIPYQ-Q008, TMIPYQ-Q009, TMIPYQ-Q010, TMIPYQ-Q013, TMIPYQ-Q029, TMIPYQ-Q032, TMIPYQ-Q036, TMIPYQ-Q041, TMIPYQ-Q042, TMIPYQ-Q056, TMIPYQ-Q059, TMIPYQ-Q060, TMIPYQ-Q061, TMIPYQ-Q062, TMIPYQ-Q063, TMIPYQ-Q064, TMIPYQ-Q065, TMIPYQ-Q066, TMIPYQ-Q067, TMIPYQ-Q068]
+  - name: Maths
+    questions: [TMIPYQ-Q011, TMIPYQ-Q022, TMIPYQ-Q023, TMIPYQ-Q019, TMIPYQ-Q025, TMIPYQ-Q015, TMIPYQ-Q016, TMIPYQ-Q024, TMIPYQ-Q020, TMIPYQ-Q031, TMIPYQ-Q017, TMIPYQ-Q039, TMIPYQ-Q050, TMIPYQ-Q018, TMIPYQ-Q021, TMIPYQ-Q027, TMIPYQ-Q040, TMIPYQ-Q055, TMIPYQ-Q012, TMIPYQ-Q014, TMIPYQ-Q026, TMIPYQ-Q053, TMIPYQ-Q052, TMIPYQ-Q069, TMIPYQ-Q057, TMIPYQ-Q071]
+  - name: Chemistry
+    questions: [TMIPYQ-Q033, TMIPYQ-Q037, TMIPYQ-Q044, TMIPYQ-Q045, TMIPYQ-Q046, TMIPYQ-Q047, TMIPYQ-Q048, TMIPYQ-Q049]
+  - name: English
+    questions: [TMIPYQ-Q028, TMIPYQ-Q030, TMIPYQ-Q034]

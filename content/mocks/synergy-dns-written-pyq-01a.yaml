@@ -1,0 +1,15 @@
+id: synergy-dns-written-pyq-01a
+exam: synergy-dns
+company: synergy
+type: paper
+title: Synergy DNS Written PYQ, Part A (Q1-100)
+description: 99 questions from the first half of a Synergy DNS written past paper (Physics, Chemistry, general science and GK). Q100 is a repeat of Q60 and is left out. Scored on the current basis (+1, -0.25).
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [SYN-Q01, SYN-Q02, SYN-Q03, SYN-Q04, SYN-Q05, SYN-Q06, SYN-Q07, SYN-Q08, SYN-Q09, SYN-Q10, SYN-Q11, SYN-Q12, SYN-Q13, SYN-Q14, SYN-Q15, SYN-Q16, SYN-Q17, SYN-Q18, SYN-Q19, SYN-Q20, SYN-Q21, SYN-Q22, SYN-Q23, SYN-Q24, SYN-Q25, SYN-Q26, SYN-Q27, SYN-Q28, SYN-Q29, SYN-Q44, SYN-Q58, SYN-Q62, SYN-Q66, SYN-Q77, SYN-Q90]
+  - name: Chemistry
+    questions: [SYN-Q31, SYN-Q32, SYN-Q33, SYN-Q34, SYN-Q35, SYN-Q36, SYN-Q37, SYN-Q38, SYN-Q39, SYN-Q40, SYN-Q41, SYN-Q42, SYN-Q43, SYN-Q45, SYN-Q46, SYN-Q47, SYN-Q48, SYN-Q49, SYN-Q64]
+  - name: General Knowledge
+    questions: [SYN-Q30, SYN-Q50, SYN-Q51, SYN-Q52, SYN-Q53, SYN-Q54, SYN-Q55, SYN-Q56, SYN-Q57, SYN-Q59, SYN-Q60, SYN-Q61, SYN-Q63, SYN-Q65, SYN-Q67, SYN-Q68, SYN-Q69, SYN-Q70, SYN-Q71, SYN-Q72, SYN-Q73, SYN-Q74, SYN-Q75, SYN-Q76, SYN-Q78, SYN-Q79, SYN-Q80, SYN-Q81, SYN-Q82, SYN-Q83, SYN-Q84, SYN-Q85, SYN-Q86, SYN-Q87, SYN-Q88, SYN-Q89, SYN-Q91, SYN-Q92, SYN-Q93, SYN-Q94, SYN-Q95, SYN-Q96, SYN-Q97, SYN-Q98, SYN-Q99]

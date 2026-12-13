@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+.wrangler/
+
+# Environment & credentials
+.env
+.env.*
+.dev.vars
+.claude/remote/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

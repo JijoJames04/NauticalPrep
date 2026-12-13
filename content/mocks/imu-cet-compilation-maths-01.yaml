@@ -1,0 +1,10 @@
+id: imu-cet-compilation-maths-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: Maths"
+description: "48 Maths questions from an IMU CET sample-paper compilation: cube roots of unity and complex numbers, conics, binary operations and groups, statistics, polynomials, vectors, matrices and calculus. Every answer recomputed; two questions (Q13 spliced stem, Q21 absent) are left out and ten defective items fixed. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Maths
+    questions: [IMUQP-MA01, IMUQP-MA02, IMUQP-MA03, IMUQP-MA04, IMUQP-MA05, IMUQP-MA06, IMUQP-MA07, IMUQP-MA08, IMUQP-MA09, IMUQP-MA10, IMUQP-MA11, IMUQP-MA12, IMUQP-MA14, IMUQP-MA15, IMUQP-MA16, IMUQP-MA17, IMUQP-MA18, IMUQP-MA19, IMUQP-MA20, IMUQP-MA22, IMUQP-MA23, IMUQP-MA24, IMUQP-MA25, IMUQP-MA26, IMUQP-MA27, IMUQP-MA28, IMUQP-MA29, IMUQP-MA30, IMUQP-MA31, IMUQP-MA32, IMUQP-MA33, IMUQP-MA34, IMUQP-MA35, IMUQP-MA36, IMUQP-MA37, IMUQP-MA38, IMUQP-MA39, IMUQP-MA40, IMUQP-MA41, IMUQP-MA42, IMUQP-MA43, IMUQP-MA44, IMUQP-MA45, IMUQP-MA46, IMUQP-MA47, IMUQP-MA48, IMUQP-MA49, IMUQP-MA50]

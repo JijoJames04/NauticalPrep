@@ -1,0 +1,22 @@
+id: imi-dns
+name: IMI DNS Sponsorship Test
+kind: sponsorship
+company: imi
+durationMinutes: 60
+totalQuestions: 64
+sections:
+  - { name: Physics, count: 15 }
+  - { name: Chemistry, count: 14 }
+  - { name: Maths, count: 24 }
+  - { name: General Aptitude, count: 5 }
+  - { name: English, count: 6 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-27
+sourceUrl: https://imi.edu.in/dns/
+notes: >-
+  International Maritime Institute's (IMI) own test pattern was NOT found (a web search on 2026-11-27 returned no notice with question counts, timing or negative marking). Everything here is a PLACEHOLDER
+  taken from the supplied past-year file (File 29): 64 questions built from 64 items, a subject mix that is heavy on maths
+  (complex numbers, circular permutations, modulus equations, dimensional analysis), +1 per correct answer, no negative marking and a 60-minute duration. Replace all of it when IMI publishes a pattern.

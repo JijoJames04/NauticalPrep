@@ -1,0 +1,17 @@
+id: sims-dns-written-pyq-01
+exam: sims-dns
+company: sims
+type: paper
+title: "SIMS DNS Written Past-Year Questions (Mariners Assemble)"
+description: "48 questions from the 50-question SIMS (Samundra Institute of Maritime Studies) DNS written past-year file: grammar and tenses, mechanics and oscillations, conics and sequences, speed problems, series and reasoning, and the data-interpretation set. The questions that were already in the SIMS sample mock were reused, and 26 new ones were built. Two items with defects were rebuilt (ellipse eccentricity with no correct option, and a hyperbola with swapped coefficients); one binomial item was unrecoverable and is not included. Scored on the SIMS placeholder basis (+2, no negative marking)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [SIMS-Q29, SIMS-Q33, SIMS-Q27, SIMS-Q30, SIMS-Q31, SIMS-Q28, SIMS-Q34, SIMSW-E06, SIMSW-E22, SIMSW-E13, SIMSW-E28, SIMSW-E45, SIMSW-E16, SIMSW-E38]
+  - name: General Aptitude
+    questions: [SIMS-Q22, SIMS-Q01, SIMS-Q03, SIMS-Q06, SIMSW-A14, SIMSW-A23, SIMSW-A32, SIMSW-A35, SIMSW-A43, SIMSW-A47, SIMSW-A50, SIMSW-A27]
+  - name: Physics
+    questions: [SIMS-Q17, SIMS-Q18, SIMS-Q15, SIMS-Q21, SIMS-Q16, SIMS-Q44, SIMS-Q20, SIMS-Q19, SIMSW-P01, SIMSW-P12, SIMSW-P24, SIMSW-P36, SIMSW-P44]
+  - name: Maths
+    questions: [SIMS-Q35, SIMS-Q41, SIMS-Q39, SIMSW-M15, SIMSW-M29, SIMSW-M31, SIMSW-M39, SIMSW-M41, SIMSW-M46]

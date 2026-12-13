@@ -1,0 +1,11 @@
+id: synergy-navigation-visual-practice-01
+exam: synergy-dns
+company: synergy
+type: practice
+title: "Synergy Navigation Practice: Route Maps and Pictures"
+description: "Four navigation questions that use a real coastline map with the route drawn on it (rhumb line and great circle) and a buoy picture. Courses and distances appear on the map only in the review. Original questions; scored on the Synergy basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Knowledge
+    questions: [SYNNV-R01, SYNNV-R02, SYNNV-R03, SYNNV-F01]

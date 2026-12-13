@@ -1,0 +1,19 @@
+id: fleet-management-top100-01
+exam: fleet-management-dns
+company: fleet-management
+type: practice
+title: "Fleet Management Top 100 Written Questions"
+description: "100 questions from a Fleet Management practice sheet (source PDF DOC-20261026-WA0027): current electricity and SI units, arithmetic and series, clocks, direction sense and blood relations, maritime geography, moles and gas laws, and probability. Every answer was recomputed. Where the source's printed answer was wrong it was corrected (mass unit, the 11.18 moles of hydrogen, the sun-elevation angle, the Q53 mole fraction not being among the options), questions with no options or a missing option were rebuilt, and the ambiguous mole comparison (Q46) was made precise. Scored on the Fleet Management basis (+2, -0.5)."
+status: published
+partial: true
+sections:
+  - name: General Aptitude
+    questions: [FMT100-Q010, FMT100-Q011, FMT100-Q012, FMT100-Q013, FMT100-Q015, FMT100-Q016, FMT100-Q017, FMT100-Q018, FMT100-Q019, FMT100-Q025, FMT100-Q026, FMT100-Q028, FMT100-Q029, FMT100-Q030, FMT100-Q032, FMT100-Q033, FMT100-Q034, FMT100-Q075, FMT100-Q076, FMT100-Q077, FMT100-Q078, FMT100-Q079, FMT100-Q080, FMT100-Q081, FMT100-Q082, FMT100-Q083, FMT100-Q084, FMT100-Q085, FMT100-Q086, FMT100-Q099, FMT100-Q100, FMT100-Q101]
+  - name: Chemistry
+    questions: [FMT100-Q043, FMT100-Q044, FMT100-Q045, FMT100-Q046, FMT100-Q047, FMT100-Q048, FMT100-Q049, FMT100-Q050, FMT100-Q051, FMT100-Q052, FMT100-Q053, FMT100-Q054, FMT100-Q055, FMT100-Q056, FMT100-Q057, FMT100-Q058, FMT100-Q059, FMT100-Q060, FMT100-Q061]
+  - name: General Knowledge
+    questions: [FMT100-Q020, FMT100-Q021, FMT100-Q022, FMT100-Q023, FMT100-Q024, FMT100-Q038, FMT100-Q039, FMT100-Q040, FMT100-Q041, FMT100-Q042]
+  - name: Maths
+    questions: [FMT100-Q014, FMT100-Q031, FMT100-Q035, FMT100-Q036, FMT100-Q037, FMT100-Q067, FMT100-Q068, FMT100-Q069, FMT100-Q070, FMT100-Q071, FMT100-Q072, FMT100-Q073, FMT100-Q074]
+  - name: Physics
+    questions: [FMT100-Q001, FMT100-Q002, FMT100-Q003, FMT100-Q004, FMT100-Q005, FMT100-Q006, FMT100-Q007, FMT100-Q008, FMT100-Q009, FMT100-Q062, FMT100-Q063, FMT100-Q064, FMT100-Q065, FMT100-Q066, FMT100-Q087, FMT100-Q088, FMT100-Q089, FMT100-Q090, FMT100-Q091, FMT100-Q092, FMT100-Q093, FMT100-Q094, FMT100-Q095, FMT100-Q096, FMT100-Q097, FMT100-Q098]

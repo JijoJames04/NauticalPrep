@@ -1,0 +1,19 @@
+id: anglo-eastern-aptitude-mock-01
+exam: anglo-eastern-dns
+company: anglo-eastern
+type: practice
+title: Anglo-Eastern Aptitude Mock Set-01
+description: 59 questions from the 60-question Anglo-Eastern aptitude mock (reasoning, quantitative aptitude, English, maritime GK and science). Q5 is left out because its figure is missing. Scored on the Anglo-Eastern basis of +1 and -0.33; the source mock itself states no negative marking.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [AE2-Q31, AE2-Q32, AE2-Q33, AE2-Q34, AE2-Q35, AE2-Q36, AE2-Q37, AE2-Q38, AE2-Q39, AE2-Q40]
+  - name: General Aptitude
+    questions: [AE2-Q01, AE2-Q02, AE2-Q03, AE2-Q04, AE2-Q06, AE2-Q07, AE2-Q08, AE2-Q09, AE2-Q10, AE2-Q11, AE2-Q12, AE2-Q13, AE2-Q14, AE2-Q15, AE2-Q16, AE2-Q17, AE2-Q18, AE2-Q19, AE2-Q20, AE2-Q21, AE2-Q22, AE2-Q23, AE2-Q24, AE2-Q25, AE2-Q26, AE2-Q27, AE2-Q28, AE2-Q29, AE2-Q30]
+  - name: Physics
+    questions: [AE2-Q51, AE2-Q53, AE2-Q55, AE2-Q56]
+  - name: Chemistry
+    questions: [AE2-Q52, AE2-Q57, AE2-Q58, AE2-Q59]
+  - name: General Knowledge
+    questions: [AE2-Q41, AE2-Q42, AE2-Q43, AE2-Q44, AE2-Q45, AE2-Q46, AE2-Q47, AE2-Q48, AE2-Q49, AE2-Q50, AE2-Q54, AE2-Q60]

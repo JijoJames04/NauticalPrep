@@ -1,0 +1,18 @@
+id: naututor-imu-cet-mock-01
+exam: imu-cet
+type: practice
+title: NauTutor IMU CET Free Mock 1
+description: "61 of the 63 questions in NauTutor's free IMU CET mock number 1, with its maritime general knowledge block (ports, straits and canals) filed under General Aptitude. Only Chemistry E4 (corrupted) and the duplicate F6 are left out; Physics Q7 and Q8 are missing in the source. Scored on the IMU CET basis of +1 and -0.25."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [NAUT-A01, NAUT-A02, NAUT-A03, NAUT-A04, NAUT-A05, NAUT-A06, NAUT-A07, NAUT-A08, NAUT-A09, NAUT-A10]
+  - name: General Aptitude
+    questions: [NAUT-B01, NAUT-B02, NAUT-B03, NAUT-B04, NAUT-B05, NAUT-B06, NAUT-B07, NAUT-B08, NAUT-B09, NAUT-B10, NAUT-B11, NAUT-B12, NAUT-B13, NAUT-B14, NAUT-B15, NAUT-C01, NAUT-C02, NAUT-C03, NAUT-C04, NAUT-C05, NAUT-C06, NAUT-C07, NAUT-C08, NAUT-C09, NAUT-C10]
+  - name: Physics
+    questions: [NAUT-D01, NAUT-D02, NAUT-D03, NAUT-D04, NAUT-D05, NAUT-D06, NAUT-D09, NAUT-D10]
+  - name: Chemistry
+    questions: [NAUT-E01, NAUT-E02, NAUT-E03, NAUT-E05, NAUT-E06, NAUT-E07, NAUT-E08, NAUT-E09, NAUT-E10]
+  - name: Maths
+    questions: [NAUT-F01, NAUT-F02, NAUT-F03, NAUT-F04, NAUT-F05, NAUT-F07, NAUT-F08, NAUT-F09, NAUT-F10]

@@ -1,0 +1,17 @@
+id: sims-dns-sample-01
+exam: sims-dns
+company: sims
+type: paper
+title: SIMS DNS Sample Paper
+description: "38 of the 44 objective questions in the Samundra Institute of Maritime Studies DNS sample paper: bar and line graph data interpretation, English usage, physics, alphabet series and maths calculation. Two maths questions with missing equations, the passage questions and the written letter are left out. Marks per question and negative marking are placeholders."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [SIMS-Q12, SIMS-Q25, SIMS-Q26, SIMS-Q27, SIMS-Q28, SIMS-Q29, SIMS-Q30, SIMS-Q31, SIMS-Q33, SIMS-Q34]
+  - name: General Aptitude
+    questions: [SIMS-Q01, SIMS-Q02, SIMS-Q03, SIMS-Q04, SIMS-Q05, SIMS-Q06, SIMS-Q07, SIMS-Q08, SIMS-Q09, SIMS-Q10, SIMS-Q22, SIMS-Q23, SIMS-Q24, SIMS-Q43]
+  - name: Physics
+    questions: [SIMS-Q15, SIMS-Q16, SIMS-Q17, SIMS-Q18, SIMS-Q19, SIMS-Q20, SIMS-Q21, SIMS-Q44]
+  - name: Maths
+    questions: [SIMS-Q35, SIMS-Q36, SIMS-Q39, SIMS-Q40, SIMS-Q41, SIMS-Q42]

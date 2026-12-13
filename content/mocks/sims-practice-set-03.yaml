@@ -1,0 +1,16 @@
+id: sims-practice-set-03
+exam: sims-dns
+type: practice
+title: "SIMS Practice Set 03"
+description: "19 questions from the SIMS practice paper, mixed English, aptitude, physics and maths. Answers were solved here because the source had no key. Scored on the SIMS placeholder basis (+2 / 0)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [SIMS5-S3Q01, SIMS5-S3Q03, SIMS5-S3Q04, SIMS5-S3Q07, SIMS5-S3Q09, SIMS5-S3Q10]
+  - name: English
+    questions: [SIMS5-S3Q02]
+  - name: Maths
+    questions: [SIMS5-S3Q05, SIMS5-S3Q06, SIMS5-S3Q08, SIMS5-S3Q13]
+  - name: General Aptitude
+    questions: [SIMS5-S3Q11, SIMS5-S3Q12, SIMS5-S3Q14, SIMS5-S3Q15, SIMS5-S3Q16, SIMS5-S3Q18, SIMS5-S3Q19, SIMS5-S3Q20]

@@ -1,0 +1,19 @@
+id: great-eastern-pre-assessment-01
+exam: great-eastern-dns
+company: great-eastern
+type: paper
+title: Great Eastern Pre-Assessment Sample
+description: 48 questions from the Great Eastern Budding Mariners sample test (English, Quantitative, Physics, Chemistry, Reasoning and maritime basics). Q11 (undefined variable) and Q15 (missing stem) are left out. Scored with a placeholder +1 and no negative marking.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [GEP-Q01, GEP-Q02, GEP-Q03, GEP-Q04, GEP-Q05, GEP-Q06, GEP-Q07, GEP-Q08, GEP-Q09, GEP-Q10]
+  - name: Maths
+    questions: [GEP-Q12, GEP-Q13, GEP-Q14, GEP-Q16, GEP-Q17, GEP-Q18, GEP-Q19, GEP-Q20, GEP-Q45, GEP-Q47]
+  - name: Physics
+    questions: [GEP-Q21, GEP-Q22, GEP-Q23, GEP-Q24, GEP-Q25, GEP-Q26, GEP-Q27, GEP-Q28, GEP-Q29, GEP-Q30]
+  - name: Chemistry
+    questions: [GEP-Q31, GEP-Q32, GEP-Q33, GEP-Q34, GEP-Q35]
+  - name: General Aptitude
+    questions: [GEP-Q36, GEP-Q37, GEP-Q38, GEP-Q39, GEP-Q40, GEP-Q41, GEP-Q42, GEP-Q43, GEP-Q44, GEP-Q46, GEP-Q48, GEP-Q49, GEP-Q50]

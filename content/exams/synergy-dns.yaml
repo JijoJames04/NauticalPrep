@@ -1,0 +1,25 @@
+id: synergy-dns
+name: Synergy DNS Sponsorship Test
+kind: sponsorship
+company: synergy
+durationMinutes: 180
+totalQuestions: 200
+sections:
+  - { name: English, count: 40 }
+  - { name: General Aptitude, count: 40 }
+  - { name: Physics, count: 34 }
+  - { name: Chemistry, count: 33 }
+  - { name: Maths, count: 33 }
+  - { name: General Knowledge, count: 20 }
+marking:
+  correct: 1
+  negative: 0.25
+  unattempted: 0
+verifiedOn: 2026-11-19
+sourceUrl: https://www.synergymarinegroup.com/wp-content/uploads/2026/03/DNS-B.Sc_.-Nautical-Science-B.Tech-Marine-Engineering.pdf
+notes: >-
+  Synergy's instructions (checked 2026-11-21) state 200 MCQs, 180 minutes, +1 per correct answer, -0.25 per wrong answer and no marks
+  for unanswered questions. Section A (100 questions) is Physics, Chemistry and Maths to the CBSE/ICSE syllabus. Section B (100 questions)
+  covers English, numerical, verbal and non-verbal reasoning, data interpretation and geography. The notice gives only these two totals, so the
+  split inside each half (34/33/33 and 40/40/20) is a PLACEHOLDER; replace it when the company publishes one. The General Knowledge group
+  holds the general-science and GK items that appear in the supplied past-paper file; the notice itself names only geography.

@@ -1,0 +1,61 @@
+---
+import BaseLayout from '@shared/layouts/BaseLayout.astro';
+import catalog from '@generated/catalog.json';
+import type { CatalogEntry } from '@shared/types/schemas';
+
+const sets = catalog.sets as CatalogEntry[];
+const marks = (n: number) => String(n);
+const label = (c: string) => c.replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase());
+
+const imu = sets.filter((s) => s.exam === 'imu-cet');
+const byCompany = new Map<string, CatalogEntry[]>();
+for (const s of sets.filter((s) => s.exam !== 'imu-cet')) {
+  const k = s.company ?? 'other';
+  byCompany.set(k, [...(byCompany.get(k) ?? []), s]);
+}
+const groups = [
+  { id: 'imu-cet', title: 'IMU CET', blurb: 'Indian Maritime University Common Entrance Test', sets: imu },
+  ...[...byCompany].map(([c, list]) => ({ id: c, title: `${label(c)} sponsorship tests`, blurb: 'Shipping company DNS sponsorship exam pattern', sets: list })),
+].filter((g) => g.sets.length > 0);
+---
+
+<BaseLayout title="NauticalPrep: IMU CET and DNS sponsorship mock tests" active="tests">
+  <main class="mx-auto grid max-w-[1200px] grid-cols-[minmax(0,1fr)] gap-10 px-4 py-8">
+    <section class="grid gap-3">
+      <h1 class="max-w-3xl text-[length:var(--text-2xl)] font-extrabold leading-tight text-brand">Practise the way the exam marks you.</h1>
+      <p class="max-w-2xl text-muted">Timed mock tests for IMU CET and shipping-company DNS sponsorship exams. Every test is scored on the current marking basis, shows marks by subject, and explains every answer step by step with a faster way to get there.</p>
+    </section>
+
+    {groups.map((g) => (
+      <section class="grid gap-4" aria-labelledby={`g-${g.id}`}>
+        <div>
+          <h2 id={`g-${g.id}`} class="text-[length:var(--text-xl)] font-extrabold">{g.title}</h2>
+          <p class="text-sm text-muted">{g.blurb}</p>
+        </div>
+        <ul class="grid gap-4" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr))">
+          {g.sets.map((s) => (
+            <li class="card grid content-between gap-4 p-5">
+              <div class="grid gap-2">
+                <div class="flex flex-wrap gap-2">
+                  {s.year && <span class="chip">{s.year}</span>}
+                  <span class="chip">{s.type}</span>
+                  {s.partial && <span class="chip">short set</span>}
+                </div>
+                <h3 class="text-lg font-bold leading-snug">{s.title}</h3>
+                {s.description && <p class="text-sm text-muted">{s.description}</p>}
+                <dl class="num mt-1 grid grid-cols-3 gap-2 text-sm">
+                  <div><dt class="text-muted">Questions</dt><dd class="font-bold">{s.questionCount}</dd></div>
+                  <div><dt class="text-muted">Time</dt><dd class="font-bold">{s.durationMinutes} min</dd></div>
+                  <div><dt class="text-muted">Marking</dt><dd class="font-bold">+{marks(s.marking.correct)} / −{marks(s.marking.negative)}</dd></div>
+                </dl>
+                <p class="text-xs text-muted">{s.sectionCounts.map((c) => `${c.name} ${c.count}`).join(' · ')}</p>
+                <p class="text-xs text-muted">Pattern verified {s.patternVerifiedOn}</p>
+              </div>
+              <a class="btn btn-primary" href={`/sets/${s.id}`}>View and start</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </main>
+</BaseLayout>

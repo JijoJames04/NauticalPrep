@@ -1,0 +1,16 @@
+id: sims-practice-set-04
+exam: sims-dns
+type: practice
+title: "SIMS Practice Set 04"
+description: "33 questions from the SIMS practice paper, mixed English, aptitude, physics and maths. Answers were solved here because the source had no key. Scored on the SIMS placeholder basis (+2 / 0)."
+status: published
+partial: true
+sections:
+  - name: General Aptitude
+    questions: [SIMS5-S4Q02, SIMS5-S4Q03, SIMS5-S4Q17, SIMS5-S4Q19, SIMS5-S4Q30, SIMS5-S4Q34, SIMS5-S4Q35, SIMS5-S4Q36, SIMS5-S4Q37, SIMS5-S4Q38]
+  - name: Physics
+    questions: [SIMS5-S4Q04, SIMS5-S4Q05, SIMS5-S4Q06, SIMS5-S4Q24, SIMS5-S4Q26, SIMS5-S4Q27]
+  - name: English
+    questions: [SIMS5-S4Q07, SIMS5-S4Q09, SIMS5-S4Q20, SIMS5-S4Q21, SIMS5-S4Q22, SIMS5-S4Q23, SIMS5-S4Q25, SIMS5-S4Q31, SIMS5-S4Q32, SIMS5-S4Q33]
+  - name: Maths
+    questions: [SIMS5-S4Q11, SIMS5-S4Q12, SIMS5-S4Q13, SIMS5-S4Q14, SIMS5-S4Q15, SIMS5-S4Q16, SIMS5-S4Q18]

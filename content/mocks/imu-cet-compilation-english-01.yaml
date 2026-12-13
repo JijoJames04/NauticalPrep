@@ -1,0 +1,10 @@
+id: imu-cet-compilation-english-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: English"
+description: "66 English questions from an IMU CET sample-paper compilation: synonyms and antonyms, spelling, a reading passage, sentence completion, idioms, jumbled proverbs, error spotting, voice and speech, and fill-in-the-blanks. Three printed fill-in-the-blank keys were wrong and were fixed, as were several truncated or ambiguous options. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [IMUQP-EN01, IMUQP-EN02, IMUQP-EN03, IMUQP-EN04, IMUQP-EN05, IMUQP-EN06, IMUQP-EN07, IMUQP-EN29, IMUQP-EN40, IMUQP-EN08, IMUQP-EN09, IMUQP-EN10, IMUQP-EN11, IMUQP-EN12, IMUQP-EN13, IMUQP-EN14, IMUQP-EN15, IMUQP-EN16, IMUQP-EN17, IMUQP-EN18, IMUQP-EN19, IMUQP-EN20, IMUQP-EN21, IMUQP-EN22, IMUQP-EN47, IMUQP-EN50, IMUQP-EN51, IMUQP-EN52, IMUQP-EN30, IMUQP-EN31, IMUQP-EN32, IMUQP-EN33, IMUQP-EN34, IMUQP-EN35, IMUQP-EN41, IMUQP-EN42, IMUQP-EN43, IMUQP-EN46, IMUQP-EN36, IMUQP-EN37, IMUQP-EN38, IMUQP-EN39, IMUQP-EN44, IMUQP-EN45, IMUQP-EN53, IMUQP-EN54, IMUQP-EN55, IMUQP-EN57, IMUQP-EN48, IMUQP-EN49, IMUQP-EN56, IMUQP-EN58, IMUQP-EN59, IMUQP-FB01, IMUQP-FB02, IMUQP-FB03, IMUQP-FB04, IMUQP-FB05, IMUQP-FB06, IMUQP-FB07, IMUQP-FB08, IMUQP-FB09, IMUQP-FB10, IMUQP-FB11, IMUQP-FB12, IMUQP-FB13]

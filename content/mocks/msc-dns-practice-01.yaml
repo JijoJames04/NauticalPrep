@@ -1,0 +1,17 @@
+id: msc-dns-practice-01
+exam: msc-dns
+company: msc
+type: practice
+title: MSC DNS Practice Set 01
+description: 48 questions in the MSC DNS sponsorship style (English, Maths, Physics, GK) from a 50-question mock. Q20 was rebuilt as a bisection question; the repeat of Q25 and Q48 (identical options, unverifiable) are left out. Scored on the current basis (+1, no negative marking).
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [MSC-Q01, MSC-Q02, MSC-Q03, MSC-Q04, MSC-Q05, MSC-Q06, MSC-Q07, MSC-Q08, MSC-Q09, MSC-Q10, MSC-Q11, MSC-Q12, MSC-Q13, MSC-Q14, MSC-Q15]
+  - name: Maths
+    questions: [MSC-Q17, MSC-Q18, MSC-Q19, MSC-Q20, MSC-Q21, MSC-Q22, MSC-Q23, MSC-Q24, MSC-Q26, MSC-Q27, MSC-Q34]
+  - name: Physics
+    questions: [MSC-Q16, MSC-Q25, MSC-Q28, MSC-Q29, MSC-Q30, MSC-Q31, MSC-Q32, MSC-Q33, MSC-Q35, MSC-Q36, MSC-Q38, MSC-Q39, MSC-Q40]
+  - name: General Knowledge
+    questions: [MSC-Q41, MSC-Q42, MSC-Q43, MSC-Q44, MSC-Q45, MSC-Q46, MSC-Q47, MSC-Q49, MSC-Q50]

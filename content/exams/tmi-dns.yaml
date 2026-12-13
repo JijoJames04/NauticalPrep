@@ -1,0 +1,24 @@
+id: tmi-dns
+name: TMI DNS Sponsorship Test
+kind: sponsorship
+company: tmi
+durationMinutes: 60
+totalQuestions: 100
+sections:
+  - { name: Physics, count: 35 }
+  - { name: Maths, count: 35 }
+  - { name: General Aptitude, count: 20 }
+  - { name: Chemistry, count: 5 }
+  - { name: English, count: 5 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-26
+sourceUrl: https://tmi.tolani.edu/wp-content/uploads/2026/06/12/DNS-Prospectus-2026.pdf
+notes: >-
+  TMI's DNS 2026-27 prospectus (checked 2026-11-26) states 100 MCQs in 60 minutes with no negative marking, split Physics 35, Mathematics 35,
+  Analytical 10, Logical 10 and General Aptitude 10, at Plus 2 level. Marks per question are not stated, so +1 is a PLACEHOLDER. The site's shared
+  section names are used: Analytical, Logical and General Aptitude (30 in all) sit under General Aptitude. The supplied past-year file (File 25)
+  also has Chemistry and English items, so 5 questions each were carved out of that 30 (leaving 20) as a PLACEHOLDER split. Other sources describe a
+  200-question Personality + Physics + Maths + Verbal + Non-verbal test; confirm against TMI's own notice.

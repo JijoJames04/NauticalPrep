@@ -1,0 +1,21 @@
+id: fleet-management-dns-practice-01
+exam: fleet-management-dns
+company: fleet-management
+type: practice
+title: Fleet Management DNS Practice Set 01
+description: A 50-question paper in the Fleet Management DNS sponsorship style (Physics, Chemistry, Maths, English, GK, Aptitude). Duplicate Q43 removed (it repeats Q14). Scored on the current basis (+2, -0.5).
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [FML-Q01, FML-Q02, FML-Q03, FML-Q04, FML-Q05, FML-Q06, FML-Q07, FML-Q08, FML-Q09, FML-Q10, FML-Q15, FML-Q16, FML-Q22, FML-Q23, FML-Q26, FML-Q31, FML-Q40, FML-Q41]
+  - name: Chemistry
+    questions: [FML-Q19, FML-Q25]
+  - name: Maths
+    questions: [FML-Q13, FML-Q14, FML-Q17, FML-Q20, FML-Q21, FML-Q28, FML-Q42, FML-Q44, FML-Q45, FML-Q46, FML-Q47]
+  - name: English
+    questions: [FML-Q24, FML-Q29, FML-Q30, FML-Q33, FML-Q34]
+  - name: General Knowledge
+    questions: [FML-Q11, FML-Q27, FML-Q36, FML-Q37, FML-Q38, FML-Q39, FML-Q48, FML-Q49, FML-Q50]
+  - name: General Aptitude
+    questions: [FML-Q12, FML-Q18, FML-Q32, FML-Q35]

@@ -1,0 +1,10 @@
+id: imu-cet-voice-word-practice-01
+exam: imu-cet
+type: practice
+title: "IMU CET English Practice: Voice, One-Word and Usage"
+description: "25 English questions: 10 active to passive conversions with the tense-preservation rule, 10 one-word substitutions, and 5 usage items (introduce to, satisfied with, approve of, a pair of trousers is, and the 'haven't drunk' item whose printed options were all ungrammatical and was corrected). Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [IMVW-V01, IMVW-V02, IMVW-V03, IMVW-V04, IMVW-V05, IMVW-V06, IMVW-V07, IMVW-V08, IMVW-V09, IMVW-V10, IMVW-W01, IMVW-W02, IMVW-W03, IMVW-W04, IMVW-W05, IMVW-W06, IMVW-W07, IMVW-W08, IMVW-W09, IMVW-W10, IMVW-C06, IMVW-C07, IMVW-C08, IMVW-C09, IMVW-C10]

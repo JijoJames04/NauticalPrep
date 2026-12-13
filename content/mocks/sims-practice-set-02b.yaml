@@ -1,0 +1,16 @@
+id: sims-practice-set-02b
+exam: sims-dns
+type: practice
+title: "SIMS Practice Set 02 (Part 2)"
+description: "42 questions from the SIMS practice paper, mixed English, aptitude, physics and maths. Answers were solved here because the source had no key. Scored on the SIMS placeholder basis (+2 / 0)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [SIMS5-S2Q49, SIMS5-S2Q54, SIMS5-S2Q55, SIMS5-S2Q56, SIMS5-S2Q57, SIMS5-S2Q69, SIMS5-S2Q82, SIMS5-S2Q83, SIMS5-S2Q84, SIMS5-S2Q85]
+  - name: General Aptitude
+    questions: [SIMS5-S2Q50, SIMS5-S2Q51, SIMS5-S2Q52, SIMS5-S2Q53, SIMS5-S2Q60, SIMS5-S2Q61, SIMS5-S2Q64, SIMS5-S2Q65, SIMS5-S2Q66, SIMS5-S2Q67, SIMS5-S2Q68, SIMS5-S2Q71, SIMS5-S2Q74, SIMS5-S2Q80, SIMS5-S2Q81]
+  - name: English
+    questions: [SIMS5-S2Q58, SIMS5-S2Q59, SIMS5-S2Q73, SIMS5-S2Q78, SIMS5-S2Q79, SIMS5-S2Q86]
+  - name: Maths
+    questions: [SIMS5-S2Q62, SIMS5-S2Q63, SIMS5-S2Q70, SIMS5-S2Q72, SIMS5-S2Q75, SIMS5-S2Q76, SIMS5-S2Q77, SIMS5-S2Q87, SIMS5-S2Q88, SIMS5-S2Q89, SIMS5-S2Q90]

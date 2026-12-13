@@ -1,0 +1,11 @@
+id: synergy-deck-cadet-model-paper-01
+exam: synergy-dns
+company: synergy
+type: paper
+title: Synergy Deck Cadet Model Paper, Maritime Knowledge
+description: "28 of the 30 questions in Section A (Maritime Knowledge) of Synergy's published Deck Cadet model paper: collision regulations, navigation, stability, cargo work, safety and pollution. Two picture questions are left out. Scored on the Synergy basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Knowledge
+    questions: [SYNDC-A01, SYNDC-A02, SYNDC-A03, SYNDC-A04, SYNDC-A05, SYNDC-A06, SYNDC-A07, SYNDC-A08, SYNDC-A09, SYNDC-A10, SYNDC-A11, SYNDC-A12, SYNDC-A13, SYNDC-A14, SYNDC-A15, SYNDC-A16, SYNDC-A17, SYNDC-A18, SYNDC-A19, SYNDC-A20, SYNDC-A22, SYNDC-A23, SYNDC-A25, SYNDC-A26, SYNDC-A27, SYNDC-A28, SYNDC-A29, SYNDC-A30]

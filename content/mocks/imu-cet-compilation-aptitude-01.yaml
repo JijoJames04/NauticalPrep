@@ -1,0 +1,10 @@
+id: imu-cet-compilation-aptitude-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: General Aptitude"
+description: "24 General Aptitude questions from an IMU CET sample-paper compilation: marks and percentage problems, speed and work, number series, coding-decoding, direction, syllogisms, liar puzzles and calendar questions. Key audited against independent calculation; three wording or option defects fixed. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Aptitude
+    questions: [IMUQP-AP01, IMUQP-AP02, IMUQP-AP03, IMUQP-AP04, IMUQP-AP05, IMUQP-AP06, IMUQP-AP07, IMUQP-AP08, IMUQP-AP09, IMUQP-AP10, IMUQP-AP11, IMUQP-AP12, IMUQP-AP13, IMUQP-AP14, IMUQP-AP15, IMUQP-AP16, IMUQP-AP17, IMUQP-AP18, IMUQP-AP19, IMUQP-AP20, IMUQP-AP21, IMUQP-AP22, IMUQP-AP23, IMUQP-AP24]

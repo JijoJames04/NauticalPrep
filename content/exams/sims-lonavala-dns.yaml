@@ -1,0 +1,24 @@
+id: sims-lonavala-dns
+name: SIMS Lonavala DNS Entrance Exam
+kind: sponsorship
+company: sims
+durationMinutes: 120
+totalQuestions: 46
+sections:
+  - { name: English, count: 5 }
+  - { name: Physics, count: 11 }
+  - { name: Chemistry, count: 10 }
+  - { name: Maths, count: 10 }
+  - { name: General Aptitude, count: 5 }
+  - { name: General Knowledge, count: 5 }
+marking:
+  correct: 2
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-28
+notes: >-
+  Pattern as printed on the Samundra Institute of Maritime Studies (SIMS), Lonavala, DNS Entrance Exam sample paper (File 31): duration 2 hours, maximum 100 marks,
+  each question 2 marks (45 objective questions = 90 marks) except English question 6, a 100-word writing task worth 10 marks, no negative marking, answer all questions.
+  The writing task is kept in the Interview area (it cannot be machine-scored). This exam has 46 questions because one physics question was rebuilt from an
+  orphan fragment of the source whose options were lost. A second SIMS format (the 70-minute psychometric paper, exam `sims-dns`) is a different test. The 2026 intake
+  pattern is not confirmed on an official notice, so check the SIMS admission page before relying on it.

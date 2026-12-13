@@ -1,0 +1,21 @@
+id: imu-cet
+name: IMU CET
+kind: imu-cet
+durationMinutes: 180
+totalQuestions: 200
+sections:
+  - { name: English, count: 25 }
+  - { name: General Aptitude, count: 25 }
+  - { name: Physics, count: 50 }
+  - { name: Chemistry, count: 25 }
+  - { name: Maths, count: 75 }
+marking:
+  correct: 1
+  negative: 0.25
+  unattempted: 0
+verifiedOn: 2026-11-19
+sourceUrl: https://collegedunia.com/exams/imu-cet/exam-pattern
+notes: >-
+  200 MCQs, 3 hours, +1 correct, -0.25 wrong, 0 unattempted (2026 pattern reported by Collegedunia and Careers360).
+  Only the Physics (50) and Chemistry (25) counts were stated by the sources; confirm the English, General Aptitude
+  and Maths split on imu.edu.in and edit this file.

@@ -1,0 +1,60 @@
+---
+import BaseLayout from '@shared/layouts/BaseLayout.astro';
+import StartPanel from '@features/exam-runner/StartPanel.vue';
+import catalog from '@generated/catalog.json';
+import type { CatalogEntry } from '@shared/types/schemas';
+
+export function getStaticPaths() {
+  return (catalog.sets as CatalogEntry[]).map((set) => ({ params: { id: set.id }, props: { set } }));
+}
+const { set } = Astro.props as { set: CatalogEntry };
+const exam = catalog.exams.find((e) => e.id === set.exam);
+const m = set.marking;
+---
+
+<BaseLayout title={`${set.title} | NauticalPrep`} description={set.description} active="tests">
+  <main class="mx-auto grid max-w-[1000px] gap-6 px-4 py-8 md:grid-cols-[minmax(0,1fr)_20rem]">
+    <div class="grid content-start gap-5">
+      <div class="grid gap-2">
+        <a href="/" class="text-sm font-semibold text-muted hover:underline">← All tests</a>
+        <h1 class="text-[length:var(--text-2xl)] font-extrabold leading-tight">{set.title}</h1>
+        {set.description && <p class="text-muted">{set.description}</p>}
+      </div>
+
+      <section class="card grid gap-3 p-5" aria-labelledby="mk">
+        <h2 id="mk" class="font-bold">How this test is marked</h2>
+        <ul class="num grid gap-1.5">
+          <li>Correct answer: <strong class="text-good">+{m.correct}</strong></li>
+          <li>Wrong answer: {m.negative > 0 ? <strong class="text-bad">−{m.negative}</strong> : <strong>no penalty</strong>}</li>
+          <li>Unanswered: <strong>{m.unattempted}</strong></li>
+        </ul>
+        <p class="text-sm text-muted">This is the current marking basis for {set.examName}, last verified on {set.patternVerifiedOn}. Always check the official notification before the real exam.{exam?.sourceUrl && <> <a class="underline" href={exam.sourceUrl} rel="noopener noreferrer">Source</a>.</>}</p>
+      </section>
+
+      <section class="card grid gap-3 p-5" aria-labelledby="sc">
+        <h2 id="sc" class="font-bold">Sections</h2>
+        <ul class="num grid gap-1.5">
+          {set.sectionCounts.map((s) => <li class="flex justify-between border-b border-line pb-1.5 last:border-0"><span>{s.name}</span><strong>{s.count} questions</strong></li>)}
+        </ul>
+        {set.partial && <p class="text-sm text-muted">This is a short set ({set.questionCount} questions). The clock is shortened in proportion to the full {exam?.totalQuestions}-question exam.</p>}
+      </section>
+
+      <section class="card grid gap-2 p-5" aria-labelledby="rules">
+        <h2 id="rules" class="font-bold">Before you start</h2>
+        <ul class="list-disc ps-5 text-sm text-muted">
+          <li>The timer keeps running if you refresh the page. Your answers are saved on this device as you go.</li>
+          <li>Use <strong>Mark &amp; next</strong> for questions you want to revisit, and the question list to jump around.</li>
+          <li>After you submit you see marks by subject, the correct answer and a step-by-step solution with a faster method for every question, and areas to improve.</li>
+        </ul>
+      </section>
+    </div>
+
+    <aside class="grid content-start gap-4 md:sticky md:top-24 md:h-fit">
+      <div class="card num grid grid-cols-2 gap-3 p-5 text-center">
+        <div><p class="text-sm text-muted">Questions</p><p class="text-3xl font-extrabold">{set.questionCount}</p></div>
+        <div><p class="text-sm text-muted">Minutes</p><p class="text-3xl font-extrabold">{set.durationMinutes}</p></div>
+      </div>
+      <StartPanel client:load id={set.id} file={set.file} contentHash={set.contentHash} durationMinutes={set.durationMinutes} />
+    </aside>
+  </main>
+</BaseLayout>

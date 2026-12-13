@@ -1,0 +1,19 @@
+id: imu-cet-2026-sample-01
+exam: imu-cet
+year: 2026
+type: practice
+title: IMU CET Sample Practice Set 01
+description: A short original set in the IMU CET pattern. Scored on the current IMU CET marking (+1, -0.25).
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [ENG-GRM-0001, ENG-VOC-0001, ENG-VOC-0002, ENG-IDM-0001]
+  - name: General Aptitude
+    questions: [APT-SER-0001, APT-PCT-0001, APT-TW-0001, APT-SDT-0001]
+  - name: Physics
+    questions: [PHY-MECH-0001, PHY-MECH-0002, PHY-MECH-0003, PHY-OPT-0001, PHY-ELEC-0001]
+  - name: Chemistry
+    questions: [CHEM-MOLE-0001, CHEM-PTAB-0001, CHEM-EQ-0001]
+  - name: Maths
+    questions: [MATH-ALG-0001, MATH-TRIG-0001, MATH-CALC-0001, MATH-MAT-0001, MATH-SEQ-0001]

@@ -1,0 +1,25 @@
+id: msc-dns
+name: MSC DNS Sponsorship Test
+kind: sponsorship
+company: msc
+durationMinutes: 90
+totalQuestions: 50
+sections:
+  - { name: English, count: 15 }
+  - { name: Maths, count: 12 }
+  - { name: Physics, count: 10 }
+  - { name: Chemistry, count: 3 }
+  - { name: General Knowledge, count: 10 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-21
+sourceUrl: https://naututor.com/msc-shipping-dns-sponsorship/
+notes: >-
+  naututor.com (page modified 17 May 2026) gives: online MCQ, 50 questions, 90 minutes, 1 mark each, NO negative marking;
+  English 15, Physics 13, Maths 12, General Knowledge 10 (Physics and Maths on the Class 11-12 syllabus).
+  Other sources differ: marineedge.in lists Maths, Physics, English and Logical Reasoning as an "expected" 2026 pattern with
+  no numbers, and the supplied question bank describes a 1.5-hour paper that also includes Chemistry. MSC's own notice
+  (mscshipmanagement.com cadet pages) was not checked, so confirm there before relying on the split.
+  File 24 (an MSC written past-year paper) includes Chemistry questions, so a Chemistry section of 3 was carved out of Physics (13 to 10) as a PLACEHOLDER split; the 50-question total is unchanged. Confirm on MSC's own notice.

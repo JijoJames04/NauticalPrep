@@ -1,0 +1,18 @@
+id: imu-cet-foundation-drill-01
+exam: imu-cet
+type: practice
+title: "IMU CET Foundation Drill (2025 Sample)"
+description: "50 warm-up questions at Class 8 to 10 level (calculus basics, units, chemistry facts, grammar, general knowledge) from a practice paper that is not an official IMU release and had no key. All 50 were answered and verified here, and three items with two defensible options (is or was, ancient or old, on or in) were pinned to one answer with a reworded stem. Designed to be cleared in about 12 minutes. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Maths
+    questions: [IMFD-Q01, IMFD-Q02, IMFD-Q03, IMFD-Q04, IMFD-Q05, IMFD-Q06, IMFD-Q07, IMFD-Q08, IMFD-Q09, IMFD-Q10]
+  - name: Physics
+    questions: [IMFD-Q11, IMFD-Q12, IMFD-Q13, IMFD-Q14, IMFD-Q15, IMFD-Q16, IMFD-Q17, IMFD-Q18, IMFD-Q19, IMFD-Q20]
+  - name: Chemistry
+    questions: [IMFD-Q21, IMFD-Q22, IMFD-Q23, IMFD-Q24, IMFD-Q25, IMFD-Q26, IMFD-Q27, IMFD-Q28, IMFD-Q29, IMFD-Q30]
+  - name: English
+    questions: [IMFD-Q31, IMFD-Q32, IMFD-Q33, IMFD-Q34, IMFD-Q35, IMFD-Q36, IMFD-Q37, IMFD-Q38, IMFD-Q39, IMFD-Q40]
+  - name: General Aptitude
+    questions: [IMFD-Q41, IMFD-Q42, IMFD-Q43, IMFD-Q44, IMFD-Q45, IMFD-Q46, IMFD-Q47, IMFD-Q48, IMFD-Q49, IMFD-Q50]

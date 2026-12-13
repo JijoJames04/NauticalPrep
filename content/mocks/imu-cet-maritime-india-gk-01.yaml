@@ -1,0 +1,10 @@
+id: imu-cet-maritime-india-gk-01
+exam: imu-cet
+type: practice
+title: "IMU CET Maritime and India GK (Salvaged List)"
+description: "21 verified general knowledge questions on ships, ports, Indian maritime institutions and India facts, taken from a pasted IMU CET GK list that had no answer key. Options were written for each item and every answer was checked against current sources; the largest-import, largest-dam and IMU-campus items were rewritten to be unambiguous, and the MS Act item notes the 2025 Act. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Aptitude
+    questions: [IMUGK-Q21, IMUGK-Q22, IMUGK-Q23, IMUGK-Q26, IMUGK-Q27, IMUGK-Q29, IMUGK-Q30, IMUGK-Q31, IMUGK-Q33, IMUGK-Q34, IMUGK-Q35, IMUGK-Q36, IMUGK-Q37, IMUGK-Q42, IMUGK-Q43, IMUGK-Q46, IMUGK-Q47, IMUGK-Q48, IMUGK-Q50, IMUGK-Q52, IMUGK-Q53]

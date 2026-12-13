@@ -1,0 +1,19 @@
+id: imi-dns-written-pyq-01
+exam: imi-dns
+company: imi
+type: paper
+title: "IMI DNS Written Past-Year Questions"
+description: "64 questions from a 64-item IMI (International Maritime Institute) DNS written past-year file: orbital physics, dimensional analysis, solid-state chemistry, and the hardest maths in the bank (complex numbers, circular permutations, modulus equations). Four items with defects (a molecular-substance item with two valid answers, a polygon with no integer solution, an unclear stem, one with a field-line option that was not clearly false) were rebuilt. Scored on a placeholder basis (+1, no negative marking)."
+status: published
+partial: false
+sections:
+  - name: Physics
+    questions: [IMIPYQ-Q001, IMIPYQ-Q002, IMIPYQ-Q003, IMIPYQ-Q004, IMIPYQ-Q005, IMIPYQ-Q006, IMIPYQ-Q007, IMIPYQ-Q008, IMIPYQ-Q009, IMIPYQ-Q010, IMIPYQ-Q011, IMIPYQ-Q012, IMIPYQ-Q013, IMIPYQ-Q014, IMIPYQ-Q030]
+  - name: Chemistry
+    questions: [IMIPYQ-Q015, IMIPYQ-Q016, IMIPYQ-Q017, IMIPYQ-Q018, IMIPYQ-Q019, IMIPYQ-Q020, IMIPYQ-Q021, IMIPYQ-Q022, IMIPYQ-Q023, IMIPYQ-Q024, IMIPYQ-Q025, IMIPYQ-Q026, IMIPYQ-Q027, IMIPYQ-Q028]
+  - name: Maths
+    questions: [IMIPYQ-Q029, IMIPYQ-Q031, IMIPYQ-Q032, IMIPYQ-Q033, IMIPYQ-Q034, IMIPYQ-Q035, IMIPYQ-Q036, IMIPYQ-Q037, IMIPYQ-Q038, IMIPYQ-Q039, IMIPYQ-Q040, IMIPYQ-Q041, IMIPYQ-Q042, IMIPYQ-Q043, IMIPYQ-Q044, IMIPYQ-Q045, IMIPYQ-Q046, IMIPYQ-Q047, IMIPYQ-Q048, IMIPYQ-Q049, IMIPYQ-Q051, IMIPYQ-Q054, IMIPYQ-Q055, IMIPYQ-Q056]
+  - name: General Aptitude
+    questions: [IMIPYQ-Q050, IMIPYQ-Q052, IMIPYQ-Q053, IMIPYQ-Q063, IMIPYQ-Q064]
+  - name: English
+    questions: [IMIPYQ-Q057, IMIPYQ-Q058, IMIPYQ-Q059, IMIPYQ-Q060, IMIPYQ-Q061, IMIPYQ-Q062]

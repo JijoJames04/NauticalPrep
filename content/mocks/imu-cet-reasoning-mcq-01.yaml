@@ -1,0 +1,10 @@
+id: imu-cet-reasoning-mcq-01
+exam: imu-cet
+type: practice
+title: "IMU CET Reasoning Practice (78 MCQs)"
+description: "78 reasoning questions from a practice PDF: analogies, coding-decoding, number and letter series, counting in sequences, blood relations, direction sense and ordering. Every key was recomputed in code and all 78 were right. Q1 and Q2 had lost their given sets, Q29 and Q78 had a blank option, and the Q56 explanation had the turn direction wrong; these were fixed. Three duplicate questions were dropped. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Aptitude
+    questions: [WA16R-Q01, WA16R-Q02, WA16R-Q03, WA16R-Q04, WA16R-Q05, WA16R-Q06, WA16R-Q07, WA16R-Q08, WA16R-Q09, WA16R-Q10, WA16R-Q11, WA16R-Q12, WA16R-Q13, WA16R-Q14, WA16R-Q15, WA16R-Q16, WA16R-Q17, WA16R-Q18, WA16R-Q19, WA16R-Q20, WA16R-Q21, WA16R-Q22, WA16R-Q23, WA16R-Q24, WA16R-Q25, WA16R-Q26, WA16R-Q27, WA16R-Q28, WA16R-Q29, WA16R-Q30, WA16R-Q31, WA16R-Q32, WA16R-Q33, WA16R-Q34, WA16R-Q35, WA16R-Q36, WA16R-Q37, WA16R-Q38, WA16R-Q39, WA16R-Q40, WA16R-Q41, WA16R-Q42, WA16R-Q43, WA16R-Q44, WA16R-Q45, WA16R-Q46, WA16R-Q47, WA16R-Q48, WA16R-Q49, WA16R-Q50, WA16R-Q51, WA16R-Q52, WA16R-Q53, WA16R-Q54, WA16R-Q55, WA16R-Q56, WA16R-Q57, WA16R-Q58, WA16R-Q59, WA16R-Q60, WA16R-Q61, WA16R-Q62, WA16R-Q63, WA16R-Q64, WA16R-Q65, WA16R-Q66, WA16R-Q67, WA16R-Q68, WA16R-Q70, WA16R-Q71, WA16R-Q72, WA16R-Q73, WA16R-Q74, WA16R-Q75, WA16R-Q76, WA16R-Q77, WA16R-Q78, WA16R-Q81]

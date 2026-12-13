@@ -1,0 +1,19 @@
+id: bsm-dns-written-pyq-01
+exam: bsm-dns
+company: bsm
+type: paper
+title: "BSM DNS Written Past-Year Questions"
+description: "51 questions from a 64-item BSM (Bernhard Schulte Shipmanagement) DNS written past-year file, after merging 11 repeats: Class 9-10 science, basic quantitative work, series and logical-inference passages. Items with no valid option or a missing figure were rebuilt (charge unit, polymer, indirect object, the 81 rupee interest). Scored on the BSM basis (+1, no negative marking, placeholder)."
+status: published
+partial: false
+sections:
+  - name: Physics
+    questions: [BSMPYQ-Q001, BSMPYQ-Q002, BSMPYQ-Q003, BSMPYQ-Q004, BSMPYQ-Q005, BSMPYQ-Q006, BSMPYQ-Q009, BSMPYQ-Q010, BSMPYQ-Q011, BSMPYQ-Q012, BSMPYQ-Q013, BSMPYQ-Q014, BSMPYQ-Q015]
+  - name: Chemistry
+    questions: [BSMPYQ-Q016, BSMPYQ-Q017, BSMPYQ-Q018, BSMPYQ-Q019, BSMPYQ-Q020, BSMPYQ-Q021, BSMPYQ-Q022, BSMPYQ-Q023, BSMPYQ-Q024, BSMPYQ-Q026, BSMPYQ-Q027, BSMPYQ-Q028, BSMPYQ-Q029]
+  - name: Maths
+    questions: [BSMPYQ-Q007, BSMPYQ-Q008, BSMPYQ-Q031, BSMPYQ-Q032, BSMPYQ-Q033, BSMPYQ-Q035, BSMPYQ-Q036, BSMPYQ-Q037]
+  - name: General Aptitude
+    questions: [BSMPYQ-Q055, BSMPYQ-Q056, BSMPYQ-Q057, BSMPYQ-Q058, BSMPYQ-Q062, BSMPYQ-Q063, BSMPYQ-Q043, BSMPYQ-Q044, BSMPYQ-Q045, BSMPYQ-Q050, BSMPYQ-Q053]
+  - name: English
+    questions: [BSMPYQ-Q042, BSMPYQ-Q047, BSMPYQ-Q049, BSMPYQ-Q052, BSMPYQ-Q054, BSMPYQ-Q060]

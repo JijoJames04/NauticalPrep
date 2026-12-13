@@ -1,0 +1,24 @@
+id: anglo-eastern-dns
+name: Anglo-Eastern DNS Sponsorship Test
+kind: sponsorship
+company: anglo-eastern
+durationMinutes: 120
+totalQuestions: 100
+sections:
+  - { name: English, count: 15 }
+  - { name: General Aptitude, count: 15 }
+  - { name: Maths, count: 20 }
+  - { name: Physics, count: 20 }
+  - { name: Chemistry, count: 15 }
+  - { name: General Knowledge, count: 15 }
+marking:
+  correct: 1
+  negative: 0.33
+  unattempted: 0
+verifiedOn: 2026-11-22
+sourceUrl: https://imumate.in/?p=2565
+notes: >-
+  imumate.in (checked 2026-11-22) lists the Anglo-Eastern online MCQ round as 100 questions on English, Aptitude, GK and PCM, 120 minutes,
+  100 marks, negative marking 0.33. The page does not say per wrong answer, so -0.33 per wrong answer is assumed. quantscan.pages.dev lists a
+  looser pattern (100-150 questions, 0.25 or 0.5 negative) and says it varies. The SECTION SPLIT is a PLACEHOLDER (no source gives it); confirm
+  on the official Anglo-Eastern notice. A psychometric test (296 questions, 60 minutes) follows and is not part of this mock.

@@ -1,0 +1,19 @@
+id: great-eastern-sponsorship-set-2-01
+exam: great-eastern-dns
+company: great-eastern
+type: practice
+title: Great Eastern Sponsorship Set-2 (Scribd)
+description: 79 of the 93 questions in the Great Eastern Sponsorship Exam Set-2 (sets and relations, kinematics, thermodynamics, trains and speed, synonyms). The 10 GK questions stay in the bank but are not in this mock because the current Great Eastern pattern has no GK section. Five wrong printed keys are corrected and unrecoverable or defective items are left out. Scored with a placeholder +1 and no negative marking.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [GE2-E77, GE2-E78, GE2-E79, GE2-E80, GE2-E81, GE2-E82, GE2-E83, GE2-E84, GE2-E85, GE2-E86, GE2-E87]
+  - name: General Aptitude
+    questions: [GE2-A16, GE2-A17, GE2-A18, GE2-A19, GE2-A20, GE2-A21, GE2-A22, GE2-A23, GE2-A24, GE2-A25, GE2-A26, GE2-A27, GE2-A28, GE2-A29, GE2-A30]
+  - name: Maths
+    questions: [GE2-M80, GE2-M81, GE2-M82, GE2-M83, GE2-M84, GE2-M85, GE2-M86, GE2-M87, GE2-M88, GE2-M89, GE2-M90, GE2-M91, GE2-M92, GE2-M93, GE2-M94, GE2-M97, GE2-M98, GE2-M99]
+  - name: Physics
+    questions: [GE2-P74, GE2-P75, GE2-P76, GE2-P77, GE2-P78, GE2-P79, GE2-P80, GE2-P81, GE2-P82, GE2-P83, GE2-P84, GE2-P85, GE2-P86, GE2-P87, GE2-P88]
+  - name: Chemistry
+    questions: [GE2-C21, GE2-C22, GE2-C23, GE2-C24, GE2-C25, GE2-C26, GE2-C27, GE2-C28, GE2-C29, GE2-C30, GE2-C31, GE2-C32, GE2-C33, GE2-C34, GE2-C35, GE2-C36, GE2-C37, GE2-C38, GE2-C39, GE2-C40]

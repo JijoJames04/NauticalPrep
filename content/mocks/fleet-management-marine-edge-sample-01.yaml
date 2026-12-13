@@ -1,0 +1,19 @@
+id: fleet-management-marine-edge-sample-01
+exam: fleet-management-dns
+company: fleet-management
+type: paper
+title: Fleet Management Sample Paper 1 (Marine Edge)
+description: "30 of 32 questions from the Marine Edge Fleet Management sample paper 2023-24: physics, one maths, chemistry, general knowledge and English. Two questions with lost or truncated stems are left out; four wrong or outdated keys were fixed (Pascal's law, the current CDS). Scored on the current basis (+2, -0.5)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [FML2-Q01, FML2-Q02, FML2-Q03, FML2-Q04]
+  - name: Maths
+    questions: [FML2-Q06]
+  - name: Chemistry
+    questions: [FML2-Q07, FML2-Q08, FML2-Q09, FML2-Q10, FML2-Q11]
+  - name: General Knowledge
+    questions: [FML2-Q12, FML2-Q13, FML2-Q14, FML2-Q15, FML2-Q16, FML2-Q17, FML2-Q18, FML2-Q19, FML2-Q20, FML2-Q21, FML2-Q22]
+  - name: English
+    questions: [FML2-Q23, FML2-Q24, FML2-Q26, FML2-Q27, FML2-Q28, FML2-Q29, FML2-Q30, FML2-Q31, FML2-Q32]

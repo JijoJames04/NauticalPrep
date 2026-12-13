@@ -1,0 +1,11 @@
+id: synergy-blueprint-practice-01
+exam: synergy-dns
+company: synergy
+type: practice
+title: "Synergy Blueprint-Aligned Practice: Maritime Knowledge"
+description: "37 original practice questions written to the Synergy DNS knowledge-paper blueprint: sailings and time, stability, collision regulations, SOLAS and MARPOL, life-saving appliances, meteorology and IALA cardinal marks. These are not past papers. Scored on the Synergy basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: General Knowledge
+    questions: [SYNBP-P01, SYNBP-P02, SYNBP-P03, SYNBP-P04, SYNBP-P05, SYNBP-P06, SYNBP-P07, SYNBP-P08, SYNBP-P09, SYNBP-P10, SYNBP-P11, SYNBP-P12, SYNBP-P13, SYNBP-P14, SYNBP-P15, SYNBP-P16, SYNBP-P17, SYNBP-P18, SYNBP-P19, SYNBP-P20, SYNBP-P21, SYNBP-P22, SYNBP-P23, SYNBP-P24, SYNBP-P25, SYNBP-P26, SYNBP-P27, SYNBP-P28, SYNBP-P29, SYNBP-P30, SYNBP-P31, SYNBP-B01, SYNBP-B02, SYNBP-B03, SYNBP-B04, SYNBP-B05, SYNBP-B06]

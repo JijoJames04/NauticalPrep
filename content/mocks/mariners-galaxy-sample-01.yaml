@@ -1,0 +1,14 @@
+id: mariners-galaxy-sample-01
+exam: imu-cet
+type: practice
+title: Mariners Galaxy Sample (Aptitude, English, Chemistry)
+description: "25 questions from the Mariners Galaxy free samples: number series, logic puzzles, vocabulary and anagrams, and a physical, organic and inorganic chemistry set. Items with missing structures or misprinted data are left out. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [MG-B04, MG-B14, MG-B15, MG-B17, MG-B18, MG-B19, MG-B21]
+  - name: General Aptitude
+    questions: [MG-B01, MG-B02, MG-B06, MG-B07, MG-B08, MG-B09, MG-B10, MG-B11, MG-B12, MG-B16, MG-B20]
+  - name: Chemistry
+    questions: [MG-B13, MG-C01, MG-C02, MG-C03, MG-C05, MG-C07, MG-C08]

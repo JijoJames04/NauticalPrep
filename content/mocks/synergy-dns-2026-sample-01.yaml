@@ -1,0 +1,20 @@
+id: synergy-dns-2026-sample-01
+exam: synergy-dns
+company: synergy
+year: 2026
+type: practice
+title: Synergy-pattern Practice Set 01 (original questions)
+description: Original practice questions in the Synergy sponsorship test pattern. Not a past paper. Aptitude is drawn by a seeded blueprint.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [ENG-GRM-0001, ENG-VOC-0001]
+  - name: General Aptitude
+    blueprint: { total: 2, byTopic: { Arithmetic: 2 }, seed: 7 }
+  - name: Physics
+    questions: [PHY-MECH-0002, PHY-MECH-0003, PHY-OPT-0001]
+  - name: Chemistry
+    questions: [CHEM-MOLE-0001, CHEM-EQ-0001]
+  - name: Maths
+    questions: [MATH-ALG-0001, MATH-MAT-0001, MATH-SEQ-0001]

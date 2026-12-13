@@ -1,0 +1,13 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "./src/**/*", "scripts/**/*", "tests/**/*"],
+  "exclude": ["dist"],
+  "compilerOptions": {
+    "types": ["bun"],
+    "paths": {
+      "@features/*": ["./src/features/*"],
+      "@shared/*": ["./src/shared/*"],
+      "@generated/*": ["./src/generated/*"]
+    }
+  }
+}

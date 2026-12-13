@@ -1,0 +1,22 @@
+id: seven-islands-dns
+name: Seven Islands DNS Online Test
+kind: sponsorship
+company: seven-islands
+durationMinutes: 30
+totalQuestions: 22
+sections:
+  - { name: Physics, count: 6 }
+  - { name: Maths, count: 8 }
+  - { name: General Aptitude, count: 4 }
+  - { name: General Knowledge, count: 4 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-27
+sourceUrl: https://www.sevenislandsshipping.com/
+notes: >-
+  Seven Islands Shipping (SISL) and its training arm SIMTI publish no test pattern that was found. Everything here is a PLACEHOLDER taken from the supplied
+  mock papers (File 27): a 12-question objective mock (physics, maths, maritime awareness) plus the maths and physics items of a technical-round mock,
+  +1 per correct answer, no negative marking and a 30-minute duration. The technical round and the situational/safety round are open-ended and are kept in the
+  Interview area, not in the timed test. Replace all of it when SISL publishes a pattern.

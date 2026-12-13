@@ -1,0 +1,24 @@
+id: fleet-management-dns
+name: Fleet Management DNS Sponsorship Test
+kind: sponsorship
+company: fleet-management
+durationMinutes: 30
+totalQuestions: 50
+sections:
+  - { name: Physics, count: 12 }
+  - { name: Chemistry, count: 6 }
+  - { name: Maths, count: 12 }
+  - { name: English, count: 6 }
+  - { name: General Knowledge, count: 8 }
+  - { name: General Aptitude, count: 6 }
+marking:
+  correct: 2
+  negative: 0.5
+  unattempted: 0
+verifiedOn: 2026-11-21
+sourceUrl: https://naututor.com/fleet-management-dns-sponsorship/
+notes: >-
+  Three coaching sites (naututor.com, imumate.in, oneoceanacademy.in) agree: 50 MCQs, 30 minutes, 2 marks each (100 total),
+  -0.5 per wrong answer. The company's own notice (training.fleetship.com/internal-notice) was not reachable, so confirm there.
+  Subjects: Physics/Chemistry/Maths (Class 11-12), Static GK, English, General Aptitude and Reasoning. The per-section
+  counts are NOT published; the split here is a PLACEHOLDER. The source paper's "1 mark each" is outdated.

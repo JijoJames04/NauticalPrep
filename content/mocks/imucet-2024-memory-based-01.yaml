@@ -1,0 +1,18 @@
+id: imucet-2024-memory-based-01
+exam: imu-cet
+type: recreated
+title: IMU CET 2024 Memory-Based Paper (JMDi)
+description: "92 questions from JMDi Academy's memory-based reconstruction of the IMU CET 2024 paper (students recalled 152 of 200 questions). Physics 23, Chemistry 18, Maths 21, Reasoning 2 and English 28 are included; the source file ends partway through English and has no General Studies. Printed keys that were wrong are corrected. Scored on the IMU CET basis of +1 and -0.25."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [IMU24-E01, IMU24-E02, IMU24-E03, IMU24-E04, IMU24-E05, IMU24-E06, IMU24-E07, IMU24-E08, IMU24-E09, IMU24-E10, IMU24-E11, IMU24-E12, IMU24-E13, IMU24-E14, IMU24-E15, IMU24-E16, IMU24-E17, IMU24-E18, IMU24-E19, IMU24-E20, IMU24-E21, IMU24-E22, IMU24-E23, IMU24-E24, IMU24-E25, IMU24-E26, IMU24-E27, IMU24-E28]
+  - name: General Aptitude
+    questions: [IMU24-R17, IMU24-R18]
+  - name: Physics
+    questions: [IMU24-P01, IMU24-P02, IMU24-P03, IMU24-P04, IMU24-P05, IMU24-P06, IMU24-P07, IMU24-P08, IMU24-P09, IMU24-P10, IMU24-P11, IMU24-P12, IMU24-P13, IMU24-P14, IMU24-P15, IMU24-P16, IMU24-P17, IMU24-P18, IMU24-P19, IMU24-P20, IMU24-P21, IMU24-P22, IMU24-P23]
+  - name: Chemistry
+    questions: [IMU24-C01, IMU24-C02, IMU24-C03, IMU24-C04, IMU24-C05, IMU24-C06, IMU24-C07, IMU24-C08, IMU24-C09, IMU24-C10, IMU24-C11, IMU24-C12, IMU24-C13, IMU24-C14, IMU24-C15, IMU24-C16, IMU24-C17, IMU24-C18]
+  - name: Maths
+    questions: [IMU24-M02, IMU24-M04, IMU24-M05, IMU24-M06, IMU24-M07, IMU24-M10, IMU24-M12, IMU24-M13, IMU24-M14, IMU24-M15, IMU24-M16, IMU24-M19, IMU24-M20, IMU24-M22, IMU24-M24, IMU24-M25, IMU24-M26, IMU24-M27, IMU24-M28, IMU24-M29, IMU24-M31]

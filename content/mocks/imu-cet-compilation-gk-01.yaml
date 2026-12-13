@@ -1,0 +1,16 @@
+id: imu-cet-compilation-gk-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: GK and Reasoning"
+description: "30 questions from the general knowledge section of an IMU CET sample-paper compilation: Indian geography, institutions and current affairs, reasoning and ciphers, and some science and maths items. The source printed few options, so four options were written for each. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [IMUQP-GK31]
+  - name: General Aptitude
+    questions: [IMUQP-GK01, IMUQP-GK02, IMUQP-GK03, IMUQP-GK04, IMUQP-GK05, IMUQP-GK07, IMUQP-GK08, IMUQP-GK09, IMUQP-GK10, IMUQP-GK11, IMUQP-GK12, IMUQP-GK13, IMUQP-GK14, IMUQP-GK15, IMUQP-GK17, IMUQP-GK19, IMUQP-GK20, IMUQP-GK21, IMUQP-GK23, IMUQP-GK25, IMUQP-GK26, IMUQP-GK27]
+  - name: Physics
+    questions: [IMUQP-GK06, IMUQP-GK16, IMUQP-GK22, IMUQP-GK29, IMUQP-GK30, IMUQP-GK32]
+  - name: Maths
+    questions: [IMUQP-GK28]

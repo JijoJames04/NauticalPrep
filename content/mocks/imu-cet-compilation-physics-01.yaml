@@ -1,0 +1,10 @@
+id: imu-cet-compilation-physics-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: Physics"
+description: "50 Physics questions from an IMU CET sample-paper compilation: rotational mechanics, simple harmonic motion, electrostatics and current electricity, nuclear and modern physics, semiconductors and logic gates. Every answer recomputed; defective items (Q1, Q9, Q13, Q21, Q26) fixed and lost data (Q28, Q32) flagged. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [IMUQP-PH01, IMUQP-PH02, IMUQP-PH03, IMUQP-PH04, IMUQP-PH05, IMUQP-PH06, IMUQP-PH07, IMUQP-PH08, IMUQP-PH09, IMUQP-PH10, IMUQP-PH11, IMUQP-PH12, IMUQP-PH13, IMUQP-PH14, IMUQP-PH15, IMUQP-PH16, IMUQP-PH17, IMUQP-PH18, IMUQP-PH19, IMUQP-PH20, IMUQP-PH21, IMUQP-PH22, IMUQP-PH23, IMUQP-PH24, IMUQP-PH25, IMUQP-PH26, IMUQP-PH27, IMUQP-PH28, IMUQP-PH29, IMUQP-PH30, IMUQP-PH31, IMUQP-PH32, IMUQP-PH33, IMUQP-PH34, IMUQP-PH35, IMUQP-PH36, IMUQP-PH37, IMUQP-PH38, IMUQP-PH39, IMUQP-PH40, IMUQP-PH41, IMUQP-PH42, IMUQP-PH43, IMUQP-PH44, IMUQP-PH45, IMUQP-PH46, IMUQP-PH47, IMUQP-PH48, IMUQP-PH49, IMUQP-PH50]

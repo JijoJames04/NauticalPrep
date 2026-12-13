@@ -1,0 +1,10 @@
+id: imu-cet-compilation-chemistry-01
+exam: imu-cet
+type: practice
+title: "IMU CET Sample Paper Compilation: Chemistry"
+description: "20 Chemistry questions from an IMU CET sample-paper compilation: colligative properties, thermodynamics, equilibrium, kinetics, colloids and surface chemistry, electrochemistry and ionic equilibrium. Every answer recomputed; five items needed option or equation fixes. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Chemistry
+    questions: [IMUQP-CH01, IMUQP-CH02, IMUQP-CH03, IMUQP-CH04, IMUQP-CH05, IMUQP-CH06, IMUQP-CH07, IMUQP-CH09, IMUQP-CH10, IMUQP-CH11, IMUQP-CH12, IMUQP-CH13, IMUQP-CH14, IMUQP-CH15, IMUQP-CH16, IMUQP-CH17, IMUQP-CH18, IMUQP-CH19, IMUQP-CH20, IMUQP-CH21]

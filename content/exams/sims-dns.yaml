@@ -1,0 +1,23 @@
+id: sims-dns
+name: SIMS DNS Sponsorship Test
+kind: sponsorship
+company: sims
+durationMinutes: 70
+totalQuestions: 44
+sections:
+  - { name: English, count: 14 }
+  - { name: General Aptitude, count: 14 }
+  - { name: Physics, count: 8 }
+  - { name: Maths, count: 8 }
+marking:
+  correct: 2
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-24
+sourceUrl: https://imumate.in/?p=2549
+notes: >-
+  Built from the SIMS (Samundra Institute of Maritime Studies) DNS sample paper supplied in File 15: 45 questions, 100 marks, 70 minutes, with
+  Q1-44 objective and Q45 a written letter (10 marks). Testing areas are VPP (data interpretation, 20), IPS (passage, 10), SAR (science and abstract
+  reasoning, 20), SWL (language, 20) and MC (maths calculation, 20). To fit the site's four shared sections, VPP and abstract series sit under
+  General Aptitude, IPS and SWL under English, and the physics questions of SAR and MC under Physics. Marks per question vary in the source and
+  negative marking is not stated, so +2 and no negative are PLACEHOLDERS (about 90 marks over 44 objective questions). Confirm on the official SIMS notice.

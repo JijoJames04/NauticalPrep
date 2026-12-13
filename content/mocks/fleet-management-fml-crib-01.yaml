@@ -1,0 +1,21 @@
+id: fleet-management-fml-crib-01
+exam: fleet-management-dns
+company: fleet-management
+type: practice
+title: "Fleet Management DNS Revision Crib Questions"
+description: "34 questions written from the Fleet Management Limited (FML) DNS revision crib (Scribd, File 28). The crib gave only topic names and one-line answers, so each question is rebuilt around its answer with four options and a worked solution; one question uses a route map (Hong Kong to the Red Sea). Scored on the Fleet Management basis (+2, -0.5)."
+status: published
+partial: true
+sections:
+  - name: Physics
+    questions: [FMLC-P01, FMLC-P02, FMLC-P03, FMLC-P04, FMLC-P05, FMLC-P06]
+  - name: Chemistry
+    questions: [FMLC-C01, FMLC-C02, FMLC-C03, FMLC-C04, FMLC-C05]
+  - name: Maths
+    questions: [FMLC-M02, FMLC-M04]
+  - name: English
+    questions: [FMLC-E01, FMLC-E02, FMLC-E03, FMLC-E04, FMLC-E05]
+  - name: General Knowledge
+    questions: [FMLC-G01, FMLC-G02, FMLC-G03, FMLC-G04, FMLC-G05, FMLC-S01, FMLC-S02, FMLC-S03, FMLC-S04, FMLC-S05, FMLC-S06]
+  - name: General Aptitude
+    questions: [FMLC-A01, FMLC-A02, FMLC-A03, FMLC-A04, FMLC-A05]

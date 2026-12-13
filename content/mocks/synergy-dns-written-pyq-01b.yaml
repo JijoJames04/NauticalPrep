@@ -1,0 +1,19 @@
+id: synergy-dns-written-pyq-01b
+exam: synergy-dns
+company: synergy
+type: paper
+title: Synergy DNS Written PYQ, Part B (Q101-200)
+description: 100 questions from the second half of a Synergy DNS written past paper (English, General Aptitude, Maths, Physics and GK). Scored on the current basis (+1, -0.25).
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [SYN-Q130, SYN-Q131, SYN-Q132, SYN-Q133, SYN-Q134, SYN-Q135, SYN-Q136, SYN-Q137, SYN-Q138, SYN-Q139, SYN-Q161, SYN-Q166, SYN-Q167, SYN-Q168, SYN-Q169, SYN-Q170, SYN-Q171, SYN-Q172, SYN-Q177, SYN-Q178, SYN-Q179, SYN-Q180]
+  - name: General Aptitude
+    questions: [SYN-Q110, SYN-Q129, SYN-Q140, SYN-Q141, SYN-Q142, SYN-Q143, SYN-Q144, SYN-Q145, SYN-Q146, SYN-Q147, SYN-Q148, SYN-Q149, SYN-Q150, SYN-Q151, SYN-Q152, SYN-Q153, SYN-Q155, SYN-Q156, SYN-Q157, SYN-Q158, SYN-Q159, SYN-Q160, SYN-Q162, SYN-Q163, SYN-Q164, SYN-Q165, SYN-Q173, SYN-Q174, SYN-Q175, SYN-Q176, SYN-Q181, SYN-Q182, SYN-Q184, SYN-Q185, SYN-Q186, SYN-Q187, SYN-Q193, SYN-Q194, SYN-Q195]
+  - name: Maths
+    questions: [SYN-Q102, SYN-Q154, SYN-Q183, SYN-Q188, SYN-Q189, SYN-Q190, SYN-Q196]
+  - name: Physics
+    questions: [SYN-Q114, SYN-Q118, SYN-Q123, SYN-Q125]
+  - name: General Knowledge
+    questions: [SYN-Q101, SYN-Q103, SYN-Q104, SYN-Q105, SYN-Q106, SYN-Q107, SYN-Q108, SYN-Q109, SYN-Q111, SYN-Q112, SYN-Q113, SYN-Q115, SYN-Q116, SYN-Q117, SYN-Q119, SYN-Q120, SYN-Q121, SYN-Q122, SYN-Q124, SYN-Q126, SYN-Q127, SYN-Q128, SYN-Q191, SYN-Q192, SYN-Q197, SYN-Q198, SYN-Q199, SYN-Q200]

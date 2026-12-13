@@ -1,0 +1,21 @@
+id: anglo-eastern-budding-mariners-01
+exam: anglo-eastern-dns
+company: anglo-eastern
+type: practice
+title: Anglo-Eastern Budding Mariners Set-01
+description: 59 questions from the Anglo-Eastern Budding Mariners exam set (Maths with vectors and calculus, Physics on gravitation, Chemistry, interest problems, speech conversion and GK). Scored on the Anglo-Eastern basis of +1 and -0.33; the section split of the full paper is a placeholder.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [AE-E01, AE-E02, AE-E03, AE-E04, AE-E05, AE-E06, AE-E07, AE-E08, AE-E09, AE-E10]
+  - name: General Aptitude
+    questions: [AE-A01, AE-A02, AE-A03, AE-A04, AE-A05, AE-A06, AE-A07, AE-A08]
+  - name: Maths
+    questions: [AE-M01, AE-M02, AE-M03, AE-M04, AE-M05, AE-M06, AE-M07, AE-M08, AE-M09, AE-M10, AE-M11, AE-M12, AE-M13]
+  - name: Physics
+    questions: [AE-P01, AE-P02, AE-P03, AE-P04, AE-P05, AE-P06, AE-P07, AE-P08, AE-P09, AE-P10]
+  - name: Chemistry
+    questions: [AE-C01, AE-C02, AE-C03, AE-C04, AE-C05, AE-C06, AE-C07, AE-C08, AE-C09, AE-C10]
+  - name: General Knowledge
+    questions: [AE-G01, AE-G02, AE-G03, AE-G04, AE-G05, AE-G06, AE-G07, AE-G08]

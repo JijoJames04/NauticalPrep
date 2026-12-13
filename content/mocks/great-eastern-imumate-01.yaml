@@ -1,0 +1,19 @@
+id: great-eastern-imumate-01
+exam: great-eastern-dns
+company: great-eastern
+type: practice
+title: Great Eastern IMUmate Set-01 (2024)
+description: 38 questions from the 40-question Great Eastern IMUmate Set-01 (conceptual Physics and Chemistry, coding and reasoning, English). Q39 and Q40 are left out because their passages are not in the source. Scored with a placeholder +1 and no negative marking.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [GEI-Q30, GEI-Q31, GEI-Q32, GEI-Q33, GEI-Q34, GEI-Q35, GEI-Q36, GEI-Q37, GEI-Q38]
+  - name: General Aptitude
+    questions: [GEI-Q19, GEI-Q20, GEI-Q21, GEI-Q22, GEI-Q23, GEI-Q24, GEI-Q25, GEI-Q26, GEI-Q27, GEI-Q28, GEI-Q29]
+  - name: Maths
+    questions: [GEI-Q01]
+  - name: Physics
+    questions: [GEI-Q02, GEI-Q03, GEI-Q04, GEI-Q05, GEI-Q06, GEI-Q07, GEI-Q08, GEI-Q09, GEI-Q10]
+  - name: Chemistry
+    questions: [GEI-Q11, GEI-Q12, GEI-Q13, GEI-Q14, GEI-Q15, GEI-Q16, GEI-Q17, GEI-Q18]

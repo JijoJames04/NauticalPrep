@@ -1,0 +1,17 @@
+id: seven-islands-dns-mock-01
+exam: seven-islands-dns
+company: seven-islands
+type: paper
+title: "Seven Islands DNS Objective Mock"
+description: "22 questions from two Seven Islands Shipping (SISL / SIMTI) DNS mock papers: Newton's laws, buoyancy and pressure, speed in knots, basic trigonometry, percentages, time and work, and maritime awareness. The open-ended technical and situational questions are in the Interview area. Scored on a placeholder basis (+1, no negative marking)."
+status: published
+partial: false
+sections:
+  - name: Physics
+    questions: [SISL-A01, SISL-A02, SISL-A03, SISL-A04, SISL-B06, SISL-B08]
+  - name: Maths
+    questions: [SISL-A05, SISL-A06, SISL-A07, SISL-C01, SISL-C02, SISL-C03, SISL-C04, SISL-C08]
+  - name: General Aptitude
+    questions: [SISL-A08, SISL-C05, SISL-C06, SISL-C07]
+  - name: General Knowledge
+    questions: [SISL-A09, SISL-A10, SISL-A11, SISL-A12]

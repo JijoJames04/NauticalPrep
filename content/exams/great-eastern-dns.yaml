@@ -1,0 +1,24 @@
+id: great-eastern-dns
+name: Great Eastern DNS Sponsorship Test
+kind: sponsorship
+company: great-eastern
+durationMinutes: 120
+totalQuestions: 102
+sections:
+  - { name: General Aptitude, count: 24 }
+  - { name: English, count: 25 }
+  - { name: Chemistry, count: 18 }
+  - { name: Physics, count: 15 }
+  - { name: Maths, count: 20 }
+marking:
+  correct: 1
+  negative: 0
+  unattempted: 0
+verifiedOn: 2026-11-21
+sourceUrl: https://blog.marineedge.in/great-eastern-dns-february-2027-form-eligibility-fees-stipend
+notes: >-
+  Two coaching sites (marineedge.in and imumate.in, checked 2026-11-21) list the online written exam as 102 questions in 120 minutes: Logical
+  Ability 24, English 25, Chemistry 18, Physics 15, Quantitative Ability 20, with sectional cut-offs and a separate psychometric test.
+  Logical Ability is filed here as General Aptitude and Quantitative Ability as Maths. NEITHER site publishes the marks per question or any
+  negative marking, so +1 and no negative marking are a PLACEHOLDER; confirm on the official notice (geinstitute.com). The supplied sample
+  paper has 50 questions at 1 mark each and includes maritime basics, which the published pattern does not list.

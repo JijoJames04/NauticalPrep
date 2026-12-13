@@ -1,0 +1,10 @@
+id: imu-cet-chemistry-nomads-01
+exam: imu-cet
+type: practice
+title: "IMU CET Chemistry: Nautical Nomads Practice"
+description: "50 chemistry questions from the Nautical Nomads Telegram practice set: states of matter and thermodynamics, electrochemistry and kinetics, bonding, metallurgy and coordination compounds. The hydrogen-bonding item was rewritten (the source key was contested) and the plaster of Paris answer corrected to hydration. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Chemistry
+    questions: [NNC-Q01, NNC-Q02, NNC-Q03, NNC-Q04, NNC-Q05, NNC-Q06, NNC-Q07, NNC-Q08, NNC-Q09, NNC-Q10, NNC-Q11, NNC-Q12, NNC-Q13, NNC-Q14, NNC-Q15, NNC-Q16, NNC-Q17, NNC-Q18, NNC-Q19, NNC-Q20, NNC-Q22, NNC-Q23, NNC-Q24, NNC-Q25, NNC-Q26, NNC-Q27, NNC-Q28, NNC-Q29, NNC-Q30, NNC-Q31, NNC-Q32, NNC-Q33, NNC-Q34, NNC-Q35, NNC-Q36, NNC-Q37, NNC-Q38, NNC-Q39, NNC-Q40, NNC-Q41, NNC-Q42, NNC-Q43A, NNC-Q43B, NNC-Q44, NNC-Q45, NNC-Q46, NNC-Q47, NNC-Q48, NNC-Q49, NNC-Q50]

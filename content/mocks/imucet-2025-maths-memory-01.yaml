@@ -1,0 +1,10 @@
+id: imucet-2025-maths-memory-01
+exam: imu-cet
+type: recreated
+title: IMU CET 2025 Memory-Based Maths
+description: "30 of the 32 Maths questions recalled from the IMU CET 2025 paper: calculus, matrices, probability, counting, 3D geometry and differential equations. Defective items are corrected and two (M16, M19) are unrecoverable. Scored on the IMU CET basis (+1, -0.25)."
+status: published
+partial: true
+sections:
+  - name: Maths
+    questions: [IMU25-M01, IMU25-M02, IMU25-M03, IMU25-M04, IMU25-M05, IMU25-M06, IMU25-M07, IMU25-M08, IMU25-M09, IMU25-M10, IMU25-M11, IMU25-M12, IMU25-M13, IMU25-M14, IMU25-M15, IMU25-M17, IMU25-M18, IMU25-M20, IMU25-M21, IMU25-M22, IMU25-M23, IMU25-M24, IMU25-M25, IMU25-M26, IMU25-M27, IMU25-M28, IMU25-M29, IMU25-M30, IMU25-M31, IMU25-M32]

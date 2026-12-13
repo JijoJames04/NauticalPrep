@@ -1,0 +1,21 @@
+id: sims-lonavala-dns-sample-01
+exam: sims-lonavala-dns
+company: sims
+type: paper
+title: "SIMS Lonavala DNS Entrance Sample Paper"
+description: "46 questions from the Samundra Institute of Maritime Studies (Lonavala) DNS entrance sample paper: English usage, physics, chemistry, maths and logic and general knowledge, in the printed pattern of 2 marks each, no negative marking, 2 hours. The 10-mark writing task is in the Interview area. Two items with weak keys were corrected (myth, weightlessness) and one physics question was rebuilt from a fragment."
+status: published
+partial: false
+sections:
+  - name: English
+    questions: [SIMLV-E01, SIMLV-E02, SIMLV-E03, SIMLV-E04, SIMLV-E05]
+  - name: Physics
+    questions: [SIMLV-P01, SIMLV-P02, SIMLV-P03, SIMLV-P04, SIMLV-P05, SIMLV-P06, SIMLV-P07, SIMLV-P08, SIMLV-P09, SIMLV-P10, SIMLV-P11]
+  - name: Chemistry
+    questions: [SIMLV-C01, SIMLV-C02, SIMLV-C03, SIMLV-C04, SIMLV-C05, SIMLV-C06, SIMLV-C07, SIMLV-C08, SIMLV-C09, SIMLV-C10]
+  - name: Maths
+    questions: [SIMLV-M01, SIMLV-M02, SIMLV-M03, SIMLV-M04, SIMLV-M05, SIMLV-M06, SIMLV-M07, SIMLV-M08, SIMLV-M09, SIMLV-M10]
+  - name: General Aptitude
+    questions: [SIMLV-L01, SIMLV-L02, SIMLV-L03, SIMLV-L04, SIMLV-L05]
+  - name: General Knowledge
+    questions: [SIMLV-L06, SIMLV-L07, SIMLV-L08, SIMLV-L09, SIMLV-L10]

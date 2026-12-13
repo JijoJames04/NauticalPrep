@@ -1,0 +1,21 @@
+id: anglo-eastern-imumate-100-01
+exam: anglo-eastern-dns
+company: anglo-eastern
+type: practice
+title: Anglo-Eastern IMUmate 100 Set-01
+description: 76 of the 100 questions in the IMUmate Anglo-Eastern set, covering maths, physics, chemistry, reasoning, English and maritime GK. Duplicates, figure-based items and defective items are left out. Scored on the Anglo-Eastern basis of +1 and -0.33.
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [AE3-Q53, AE3-Q75, AE3-Q87, AE3-Q97, AE3-Q98]
+  - name: General Aptitude
+    questions: [AE3-Q10, AE3-Q13, AE3-Q14, AE3-Q15, AE3-Q20, AE3-Q29, AE3-Q54, AE3-Q55, AE3-Q58, AE3-Q59, AE3-Q60, AE3-Q63, AE3-Q65, AE3-Q70, AE3-Q71, AE3-Q73, AE3-Q74, AE3-Q78, AE3-Q91]
+  - name: Maths
+    questions: [AE3-Q01, AE3-Q02, AE3-Q04, AE3-Q05, AE3-Q06, AE3-Q08, AE3-Q09, AE3-Q11, AE3-Q17, AE3-Q18]
+  - name: Physics
+    questions: [AE3-Q03, AE3-Q07, AE3-Q12, AE3-Q19, AE3-Q24, AE3-Q25, AE3-Q26, AE3-Q27, AE3-Q28, AE3-Q30, AE3-Q31, AE3-Q32, AE3-Q33, AE3-Q34, AE3-Q35, AE3-Q36, AE3-Q37, AE3-Q38, AE3-Q50, AE3-Q51, AE3-Q77, AE3-Q81, AE3-Q89, AE3-Q93, AE3-Q94, AE3-Q99]
+  - name: Chemistry
+    questions: [AE3-Q21, AE3-Q22, AE3-Q23, AE3-Q42, AE3-Q43, AE3-Q44, AE3-Q46, AE3-Q48, AE3-Q49, AE3-Q84]
+  - name: General Knowledge
+    questions: [AE3-Q41, AE3-Q52, AE3-Q56, AE3-Q72, AE3-Q83, AE3-Q88]

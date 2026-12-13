@@ -1,0 +1,19 @@
+id: msc-dns-written-pyq-01
+exam: msc-dns
+company: msc
+type: paper
+title: "MSC DNS Written Past-Year Questions"
+description: "83 distinct questions from a 145-question MSC written past-year file (about 55 internal repeats merged; Q116-120 absent in the source): English, Maths, Physics, Chemistry and GK. Defective items were corrected: wrong or missing options were fixed, one false geometry claim was reversed and ambiguous stems were reworded. Questions already in the IMUmate MSC set are not repeated. Scored on the MSC basis (+1, no negative marking)."
+status: published
+partial: true
+sections:
+  - name: English
+    questions: [MSCPYQ-Q048, MSCPYQ-Q065, MSCPYQ-Q073, MSCPYQ-Q092, MSCPYQ-Q095, MSCPYQ-Q098, MSCPYQ-Q103, MSCPYQ-Q045, MSCPYQ-Q067, MSCPYQ-Q069, MSCPYQ-Q097, MSCPYQ-Q144, MSCPYQ-Q074, MSCPYQ-Q075, MSCPYQ-Q076, MSCPYQ-Q099, MSCPYQ-Q100, MSCPYQ-Q101, MSCPYQ-Q102, MSCPYQ-Q104, MSCPYQ-Q105, MSCPYQ-Q107, MSCPYQ-Q109, MSCPYQ-Q110, MSCPYQ-Q111]
+  - name: Maths
+    questions: [MSCPYQ-Q021, MSCPYQ-Q023, MSCPYQ-Q025, MSCPYQ-Q026, MSCPYQ-Q028, MSCPYQ-Q029, MSCPYQ-Q030, MSCPYQ-Q031, MSCPYQ-Q039, MSCPYQ-Q056, MSCPYQ-Q057, MSCPYQ-Q058, MSCPYQ-Q061, MSCPYQ-Q088, MSCPYQ-Q089, MSCPYQ-Q094, MSCPYQ-Q096, MSCPYQ-Q137]
+  - name: Physics
+    questions: [MSCPYQ-Q001, MSCPYQ-Q004, MSCPYQ-Q009, MSCPYQ-Q010, MSCPYQ-Q011, MSCPYQ-Q012, MSCPYQ-Q042, MSCPYQ-Q047, MSCPYQ-Q051, MSCPYQ-Q055, MSCPYQ-Q112, MSCPYQ-Q113, MSCPYQ-Q114, MSCPYQ-Q115, MSCPYQ-Q122, MSCPYQ-Q123, MSCPYQ-Q124, MSCPYQ-Q143]
+  - name: Chemistry
+    questions: [MSCPYQ-Q014, MSCPYQ-Q015, MSCPYQ-Q016, MSCPYQ-Q017, MSCPYQ-Q018, MSCPYQ-Q019, MSCPYQ-Q020, MSCPYQ-Q032, MSCPYQ-Q037, MSCPYQ-Q050, MSCPYQ-Q084, MSCPYQ-Q085, MSCPYQ-Q127]
+  - name: General Knowledge
+    questions: [MSCPYQ-Q033, MSCPYQ-Q034, MSCPYQ-Q035, MSCPYQ-Q091, MSCPYQ-Q093, MSCPYQ-Q129, MSCPYQ-Q131, MSCPYQ-Q036, MSCPYQ-Q078]
