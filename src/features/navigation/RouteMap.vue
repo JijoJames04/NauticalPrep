@@ -127,7 +127,7 @@ const label = computed(() => `${props.route.title ?? 'Sea route'}: ${props.route
 
 <template>
   <figure class="grid min-w-0 gap-2" :aria-label="label">
-    <div class="min-w-0 overflow-hidden rounded-xl border border-line" style="background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface))">
+    <div class="min-w-0 overflow-hidden rounded-xl border border-line" :style="{ aspectRatio: `${W} / ${H}`, background: 'color-mix(in srgb, var(--accent-soft) 55%, var(--surface))' }">
       <svg :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="label" class="block h-auto w-full" preserveAspectRatio="xMidYMid meet">
         <g stroke="var(--border)" stroke-width="1" opacity="0.7">
           <line v-for="l in lonLines" :key="`x${l.x}`" :x1="l.x" y1="0" :x2="l.x" :y2="H" />

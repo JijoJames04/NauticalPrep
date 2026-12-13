@@ -6,7 +6,9 @@ import tailwindcss from '@tailwindcss/vite';
 // Static by default. Only routes with `export const prerender = false` run in the Worker.
 export default defineConfig({
   integrations: [vue()],
-  adapter: cloudflare(),
+  adapter: cloudflare({ imageService: 'passthrough' }),
+  session: false,
+  build: { format: 'file', inlineStylesheets: 'always' },
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   vite: {
     plugins: [tailwindcss()],

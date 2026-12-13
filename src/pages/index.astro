@@ -25,8 +25,8 @@ const groups = [
       <p class="max-w-2xl text-muted">Timed mock tests for IMU CET and shipping-company DNS sponsorship exams. Every test is scored on the current marking basis, shows marks by subject, and explains every answer step by step with a faster way to get there.</p>
     </section>
 
-    {groups.map((g) => (
-      <section class="grid gap-4" aria-labelledby={`g-${g.id}`}>
+    {groups.map((g, gi) => (
+      <section class={`grid gap-4${gi > 0 ? ' cv-section' : ''}`} aria-labelledby={`g-${g.id}`}>
         <div>
           <h2 id={`g-${g.id}`} class="text-[length:var(--text-xl)] font-extrabold">{g.title}</h2>
           <p class="text-sm text-muted">{g.blurb}</p>

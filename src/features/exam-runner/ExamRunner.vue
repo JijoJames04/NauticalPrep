@@ -94,13 +94,13 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div v-if="store.state === 'loading' || store.state === 'submitted'" class="grid min-h-[60dvh] place-items-center p-6 text-muted" role="status">Loading your test…</div>
+  <main v-if="store.state === 'loading' || store.state === 'submitted'" class="grid min-h-[60dvh] place-items-center p-6 text-muted" role="status">Loading your test…</main>
 
-  <div v-else-if="store.state !== 'ready'" class="mx-auto grid max-w-md gap-4 p-6 text-center">
+  <main v-else-if="store.state !== 'ready'" class="mx-auto grid max-w-md gap-4 p-6 text-center">
     <h1 class="text-xl font-bold">{{ store.state === 'missing' ? 'This attempt was not found' : 'This test could not be loaded' }}</h1>
     <p class="text-muted">{{ store.state === 'missing' ? 'It may have been started on another device or browser. Attempts are stored on the device where you started them.' : 'The test may have been updated, or you may be offline. Start it again from the library.' }}</p>
     <a class="btn btn-primary" href="/">Back to tests</a>
-  </div>
+  </main>
 
   <div v-else-if="store.set && store.attempt && q" class="mx-auto grid max-w-[96rem] grid-cols-[minmax(0,1fr)] gap-3 px-4 pb-32 pt-3 sm:gap-4 sm:px-6 sm:pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,22rem)] lg:px-8 lg:pb-6">
     <header class="sticky top-0 z-20 -mx-4 col-span-full flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-surface/95 px-4 py-2 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">

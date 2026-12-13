@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import MathText from '@features/math/MathText.vue';
 import RouteMap from '@features/navigation/RouteMap.vue';
 import { formatCompany } from '@shared/lib/format';
@@ -58,12 +58,18 @@ const categoryCounts = computed(() => {
   for (const it of props.items) counts[it.category] = (counts[it.category] ?? 0) + 1;
   return counts;
 });
+const PAGE_SIZE = 25;
+const visibleLimit = ref(PAGE_SIZE);
+watch([q, category, company], () => {
+  visibleLimit.value = PAGE_SIZE;
+});
 const shown = computed(() => {
   const term = q.value.trim().toLowerCase();
   return indexedItems.value
     .filter(({ item, hay }) => (!category.value || item.category === category.value) && (!company.value || item.company === company.value) && (!term || hay.includes(term)))
     .map(({ item }) => item);
 });
+const visible = computed(() => shown.value.slice(0, visibleLimit.value));
 const paragraphs = (t: string) => t.split(/\n{2,}/).map((p) => p.split('\n'));
 const isBullet = (l: string) => /^\s*[-*]\s+/.test(l);
 const bullet = (l: string) => l.replace(/^\s*[-*]\s+/, '');
@@ -98,11 +104,15 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
       </button>
     </div>
 
-    <p class="text-sm text-muted" role="status">{{ shown.length }} question{{ shown.length === 1 ? '' : 's' }} shown · {{ done.size }} marked as practised</p>
+    <p class="text-sm text-muted" role="status">
+      <template v-if="visible.length < shown.length">Showing {{ visible.length }} of {{ shown.length }} questions</template>
+      <template v-else>{{ shown.length }} question{{ shown.length === 1 ? '' : 's' }} shown</template>
+      · {{ done.size }} marked as practised
+    </p>
     <p v-if="shown.length === 0" class="card p-4 text-muted">Nothing matches. Clear the search or the filters.</p>
 
     <ul class="grid gap-3">
-      <li v-for="it in shown" :key="it.id" class="card overflow-hidden">
+      <li v-for="it in visible" :key="it.id" class="card cv-item overflow-hidden">
         <div class="grid gap-2 p-4">
           <div class="flex flex-wrap items-center gap-2 text-xs">
             <span class="chip">{{ it.category }}</span>
@@ -111,7 +121,7 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
             <span class="chip">{{ askedWord[it.asked] }}</span>
             <span v-if="!it.reviewed" class="chip text-warn">not yet reviewed</span>
           </div>
-          <h2 class="text-lg font-bold leading-snug"><MathText :text="it.question" /></h2>
+          <h2 class="text-lg font-bold leading-snug"><MathText v-if="it.question.includes('$')" :text="it.question" /><template v-else>{{ it.question }}</template></h2>
           <div class="flex flex-wrap items-center gap-2">
             <button type="button" class="btn btn-primary min-h-10" :aria-expanded="open.has(it.id)" :aria-controls="`a-${it.id}`" @click="toggleOpen(it.id)">
               {{ open.has(it.id) ? 'Hide answer' : practice ? 'Reveal answer' : 'Show answer' }}
@@ -154,5 +164,10 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
         </div>
       </li>
     </ul>
+
+    <div v-if="visible.length < shown.length" class="flex flex-wrap items-center justify-center gap-2 pt-1">
+      <button type="button" class="btn btn-primary" @click="visibleLimit += PAGE_SIZE">Show {{ Math.min(PAGE_SIZE, shown.length - visible.length) }} more</button>
+      <button type="button" class="btn" @click="visibleLimit = shown.length">Show all ({{ shown.length }})</button>
+    </div>
   </section>
 </template>

@@ -22,7 +22,7 @@ const letters = ['A', 'B', 'C', 'D'];
     </div>
 
     <div v-if="question.figure || question.route" class="mb-4 grid min-w-0 max-w-3xl gap-3 sm:mb-5">
-      <QuestionFigure v-if="question.figure" :figure="question.figure" />
+      <QuestionFigure v-if="question.figure" :figure="question.figure" eager />
       <RouteMap v-if="question.route" :key="question.id" :route="question.route" :reveal="false" />
     </div>
 

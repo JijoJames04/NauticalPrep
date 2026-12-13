@@ -30,15 +30,15 @@ const when = computed(() => new Date(result.value!.submittedAt).toLocaleString(u
 </script>
 
 <template>
-  <div v-if="status === 'loading'" class="grid min-h-[50dvh] place-items-center text-muted" role="status">Loading your results…</div>
+  <main v-if="status === 'loading'" class="grid min-h-[50dvh] place-items-center text-muted" role="status">Loading your results…</main>
 
-  <div v-else-if="status === 'missing' || !result" class="mx-auto grid max-w-md gap-4 p-6 text-center">
+  <main v-else-if="status === 'missing' || !result" class="mx-auto grid max-w-md gap-4 p-6 text-center">
     <h1 class="text-xl font-bold">Result not found</h1>
     <p class="text-muted">Results are stored on the device where the test was taken.</p>
     <a class="btn btn-primary" href="/history">Go to history</a>
-  </div>
+  </main>
 
-  <div v-else class="shell grid grid-cols-[minmax(0,1fr)] gap-8 py-6">
+  <main v-else class="shell grid grid-cols-[minmax(0,1fr)] gap-8 py-6">
     <header class="card grid grid-cols-[minmax(0,1fr)] gap-4 p-4 sm:p-6 md:grid-cols-[auto_minmax(0,1fr)] md:items-center md:gap-8">
       <div class="num">
         <p class="text-sm font-semibold text-muted">Your score</p>
@@ -78,5 +78,5 @@ const when = computed(() => new Date(result.value!.submittedAt).toLocaleString(u
 
     <div id="review" class="scroll-mt-20"><SolutionReview :result="result" /></div>
     <div id="improve" class="scroll-mt-20"><ImprovementReport :report="result.report" /></div>
-  </div>
+  </main>
 </template>

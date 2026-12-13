@@ -86,7 +86,7 @@ const jump = (id: string) => {
 
       <div class="grid content-start gap-3">
         <p v-if="filtered.length === 0" class="card p-4 text-muted">No questions match this filter.</p>
-        <article v-for="{ r, q, n, sol } in filtered" :id="`q-${r.id}`" :key="r.id" class="card scroll-mt-20 overflow-hidden">
+        <article v-for="{ r, q, n, sol } in filtered" :id="`q-${r.id}`" :key="r.id" class="card cv-item scroll-mt-20 overflow-hidden">
           <button type="button" class="flex w-full flex-wrap items-center gap-2 p-4 text-left" :aria-expanded="open.has(r.id)" @click="toggle(r.id)">
             <span class="num grid size-8 place-items-center rounded-full border-2 text-sm font-bold" :class="tone[r.status]" aria-hidden="true">{{ n }}</span>
             <span class="font-semibold">Question {{ n }}</span>

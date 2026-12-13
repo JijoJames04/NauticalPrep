@@ -10,8 +10,8 @@ const cache = new Map<string, string>();
 
 export function loadKatex(): Promise<void> {
   if (!loading) {
-    loading = Promise.all([import('katex'), import('katex/contrib/mhchem')])
-      .then(([k]) => {
+    loading = Promise.all([import('katex/dist/katex.min.css'), import('katex'), import('katex/contrib/mhchem')])
+      .then(([, k]) => {
         katex = (k.default ?? k) as unknown as KatexModule;
         mathReady.value = true;
       })

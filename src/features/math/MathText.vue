@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import 'katex/dist/katex.min.css';
 import { computed, watch } from 'vue';
 import { splitMath } from './macros';
 import { loadKatex, mathReady, renderMath } from './katexLoader';

@@ -13,11 +13,11 @@
   --brand-contrast: #ffffff;
   --accent: #0e8f86;
   --accent-soft: #d9f3f0;
-  --good: #14804a;
+  --good: #117342;
   --good-soft: #dcf5e7;
   --bad: #b42318;
   --bad-soft: #fde4e1;
-  --warn: #946200;
+  --warn: #855700;
   --warn-soft: #fdf0cf;
   --mark: #6d3bd2;
   --mark-soft: #ebe3fb;
@@ -90,6 +90,8 @@
   .auto-grid-fit { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
   .chip-strip { scrollbar-width: none; -ms-overflow-style: none; }
   .chip-strip::-webkit-scrollbar { display: none; }
+  .cv-section { content-visibility: auto; contain-intrinsic-size: auto 480px; }
+  .cv-item { content-visibility: auto; contain-intrinsic-size: auto 72px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; min-width: 0; }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: .5rem 1.1rem; border-radius: .75rem; font-weight: 600; border: 1px solid var(--border); background: var(--surface); color: var(--text); transition: background .15s, border-color .15s; }
   .btn:hover { background: var(--surface-2); }
