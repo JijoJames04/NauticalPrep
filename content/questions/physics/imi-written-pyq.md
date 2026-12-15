@@ -545,7 +545,7 @@ review:
 **Answer:** C
 
 **Solution:**
-1. Reduced by $36\%$ means $g\'=0.64g$. Use $g\'=g\left(\dfrac{R}{R+h}\right)^{2}$.
+1. Reduced by $36\%$ means $g'=0.64g$. Use $g'=g\left(\dfrac{R}{R+h}\right)^{2}$.
 2. So $\dfrac{R}{R+h}=0.8$, which gives $R+h=1.25R$.
 3. Compute: $$h=0.25R=0.25\times6400=1600\,\mathrm{km}$$
 

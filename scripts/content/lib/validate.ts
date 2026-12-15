@@ -17,18 +17,50 @@ export interface ValidateOptions {
 
 const MONTH_MS = 30 * 24 * 3600 * 1000;
 
+const mathCache = new Map<string, string | null>();
+
 function checkMath(src: string, display: boolean): string | null {
+  const key = `${display ? '1' : '0'}:${src}`;
+  const cached = mathCache.get(key);
+  if (cached !== undefined) return cached;
+  let err: string | null = null;
   try {
     katex.renderToString(src, { displayMode: display, throwOnError: true, strict: 'error', macros: { ...KATEX_MACROS }, trust: false });
-    return null;
   } catch (e) {
-    return (e as Error).message.replace(/^KaTeX parse error: /, '');
+    err = (e as Error).message.replace(/^KaTeX parse error: /, '');
   }
+  mathCache.set(key, err);
+  return err;
+}
+
+const PLAIN_TEX_CMD = /\\(?:ce|frac|dfrac|tfrac|cfrac|sqrt|times|div|pm|mp|cdot|circ|degree|theta|alpha|beta|gamma|delta|Delta|lambda|mu|sigma|omega|Omega|pi|infty|leq|le|geq|ge|neq|ne|approx|equiv|to|rightarrow|Rightarrow|leftarrow|leftrightarrow|mathrm|mathbf|mathbb|text|textbf|sin|cos|tan|cot|sec|csc|log|ln|lim|int|sum|prod|binom|left|right|vec|vect|bar|hat|dd|abs)\b/;
+
+function hasUnclosedMath(input: string): boolean {
+  let i = 0;
+  while (i < input.length) {
+    if (input[i] === '\\' && input[i + 1] === '$') {
+      i += 2;
+      continue;
+    }
+    if (input[i] === '$') {
+      const disp = input[i + 1] === '$';
+      const open = disp ? 2 : 1;
+      const close = input.indexOf(disp ? '$$' : '$', i + open);
+      if (close === -1) return true;
+      i = close + open;
+      continue;
+    }
+    i++;
+  }
+  return false;
 }
 
 /** Math + typography lint for one authored string. `isMathOnly` marks fields that are display math without delimiters. */
 export function lintText(text: string, label: string, isMathOnly = false): { level: 'error' | 'warn'; message: string }[] {
   const out: { level: 'error' | 'warn'; message: string }[] = [];
+  if (!isMathOnly && hasUnclosedMath(text)) {
+    out.push({ level: 'error', message: `${label}: unclosed $ or $$ math delimiter` });
+  }
   const segments = isMathOnly ? [{ type: 'math' as const, value: text, display: true }] : splitMath(text);
   for (const seg of segments) {
     if (seg.type === 'math') {
@@ -38,9 +70,11 @@ export function lintText(text: string, label: string, isMathOnly = false): { lev
       if (/\d\s*[x*]\s*\d/.test(seg.value.replace(/\\[a-zA-Z]+/g, ''))) out.push({ level: 'warn', message: `${label}: use \\times for multiplication in "${seg.value.slice(0, 50)}"` });
     } else {
       const t = seg.value;
-      if (/\b[a-zA-Z0-9]\^[0-9{(]/.test(t)) out.push({ level: 'error', message: `${label}: write exponents inside math ($x^{2}$), not as plain text` });
+      if (PLAIN_TEX_CMD.test(t)) out.push({ level: 'error', message: `${label}: wrap LaTeX commands inside $...$ so they render` });
+      if (/[a-zA-Z0-9\)]\^[-\{\(0-9a-zA-Z]/.test(t)) out.push({ level: 'error', message: `${label}: write exponents inside math ($x^{2}$), not as plain text` });
+      if (/\b[a-zA-Z][a-zA-Z0-9]*_\{?[a-zA-Z0-9]+\}?/.test(t)) out.push({ level: 'error', message: `${label}: write subscripts inside math ($K_{b}$), not as plain text` });
       if (/\b(?:sqrt|root)\s*\(/.test(t)) out.push({ level: 'error', message: `${label}: write roots as $\\sqrt{...}$, not sqrt()` });
-      if (/\b(?:H2O|H2SO4|CO2|NaCl|NH3|CH4|O2|N2|H2|HCl|NaOH)\b/.test(t) && !/\\ce/.test(text)) {
+      if (/\b(?:H2O|H2SO4|CO2|NaCl|NH3|CH4|O2|N2|H2|HCl|NaOH|NH4OH|Na2CO3|NO2|SO2)\b/.test(t)) {
         out.push({ level: 'error', message: `${label}: write chemical formulas as $\\ce{...}$ so subscripts render` });
       }
       if (/\d\s*->\s*\d|\b[A-Za-z]\s->\s[A-Za-z]/.test(t)) out.push({ level: 'warn', message: `${label}: use proper arrows inside math` });
@@ -89,12 +123,15 @@ export function validate(loaded: Loaded, opts: ValidateOptions = {}): Validation
     check(q.text, 'question');
     q.options.forEach((o, i) => check(o, `option ${'ABCD'[i]}`));
     q.steps.forEach((s, i) => {
+      check(s.title, `step ${i + 1} title`);
       check(s.explain, `step ${i + 1}`);
       check(s.math, `step ${i + 1} math`, true);
     });
     check(q.shortcut?.explain, 'shortcut');
     check(q.shortcut?.math, 'shortcut math', true);
     check(q.mistake, 'mistake');
+    check(q.figure?.caption, 'figure caption');
+    check(q.solutionFigure?.caption, 'solution figure caption');
 
     const numerical = q.tags.includes('numerical');
     const minSteps = numerical ? 3 : 2;

@@ -664,7 +664,7 @@ review:
 **Solution:**
 1. Pentan-2-one is a methyl ketone:
     $$\ce{CH3-CO-CH2CH2CH3}$$
-2. It gives a yellow precipitate of iodoform with $\ce{I2}$/NaOH.
+2. It gives a yellow precipitate of iodoform with $\ce{I2}$/$\ce{NaOH}$.
     $$\ce{CH3COR + 3I2 + 4NaOH -> CHI3 + RCOONa + 3NaI + 3H2O}$$
 3. Pentan-3-one has no $\ce{CH3CO-}$ group, so it gives no precipitate.
 

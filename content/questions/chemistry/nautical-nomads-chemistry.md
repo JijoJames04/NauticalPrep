@@ -1466,7 +1466,7 @@ review:
 **Answer:** A
 
 **Solution:**
-1. The ending N means that the nitrite is bound through nitrogen, as -NO2.
+1. The ending N means that the nitrite is bound through nitrogen, as $\ce{-NO2}$.
 2. The charge is $+3+0+(-1)=+2$. Binding through oxygen would be -ONO.
 3. So the answer is $\ce{[Co(NH3)5NO2]^2+}$.
 
@@ -1646,7 +1646,7 @@ review:
 **Answer:** B
 
 **Solution:**
-1. The nitrite ligand can bind through oxygen (-ONO) or through nitrogen (-NO2).
+1. The nitrite ligand can bind through oxygen ($\ce{-ONO}$) or through nitrogen ($\ce{-NO2}$).
 2. The two forms are linkage isomers.
 3. So the answer is linkage isomerism.
 

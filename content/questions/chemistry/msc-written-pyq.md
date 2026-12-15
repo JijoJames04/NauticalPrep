@@ -29,7 +29,7 @@ review:
 **Solution:**
 1. pH below 7 is acidic; above 7 is basic.
 2. Lime juice and wine are acidic, and pure water is neutral at $7$.
-3. Caustic soda (NaOH) is a strong base with a pH near $14$.
+3. Caustic soda ($\ce{NaOH}$) is a strong base with a pH near $14$.
 
 **Shortcut:** The strong base gives the highest pH. Time saved: 5s
 
@@ -446,7 +446,7 @@ review:
 
 **Solution:**
 1. Isotopes have the same atomic number and different mass numbers.
-2. They are $^1\mathrm{H}$, $^2\mathrm{H}$ and $^3\mathrm{H}$.
+2. They are $\ce{^1H}$, $\ce{^2H}$ and $\ce{^3H}$.
 3. So they are isotopes of hydrogen.
 
 **Shortcut:** Hydrogen has three named isotopes. Time saved: 5s

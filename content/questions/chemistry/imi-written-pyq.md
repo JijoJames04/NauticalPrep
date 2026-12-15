@@ -142,9 +142,9 @@ review:
 2. Above $800\,^\circ\mathrm{C}$ it decomposes fully: $\ce{4NaNO3 -> 2Na2O + 2N2 + 5O2}$.
 3. The products are $\ce{Na2O}$, $\ce{N2}$ and $\ce{O2}$, but never $\ce{NO2}$ (which comes from heavy-metal nitrates such as lead nitrate).
 
-**Shortcut:** Alkali metal nitrates do not give brown NO2. Time saved: 5s
+**Shortcut:** Alkali metal nitrates do not give brown $\ce{NO2}$. Time saved: 5s
 
-**Mistake:** Assuming every nitrate gives NO2.
+**Mistake:** Assuming every nitrate gives $\ce{NO2}$.
 
 ---
 id: IMIPYQ-Q019
@@ -366,7 +366,7 @@ review:
 
 **Shortcut:** Two gases do it: carbon dioxide and sulphur dioxide. Time saved: 5s
 
-**Mistake:** Forgetting that SO2 also turns limewater milky.
+**Mistake:** Forgetting that $\ce{SO2}$ also turns limewater milky.
 
 ---
 id: IMIPYQ-Q025

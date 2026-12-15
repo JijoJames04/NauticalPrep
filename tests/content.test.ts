@@ -70,6 +70,12 @@ describe('parser', () => {
     const two = `${good}\n${good.replace('T-0001', 'T-0002')}`;
     expect(parseQuestionFile(two, 'x.md').questions.map((q) => q.front.id)).toEqual(['T-0001', 'T-0002']);
   });
+
+  test('splitTitle does not split a step inside $...$ math', () => {
+    const sample = good.replace('2. Add: Sum them.', '2. Use $f: A \\to B$: verify domain.');
+    const { questions } = parseQuestionFile(sample, 'x.md');
+    expect(questions[0]!.steps[1]).toMatchObject({ title: 'Use $f: A \\to B$', explain: 'verify domain.' });
+  });
 });
 
 describe('math and typography lint', () => {
@@ -79,8 +85,12 @@ describe('math and typography lint', () => {
   });
   test('rejects plain-text exponents, missing thin space and broken LaTeX', () => {
     expect(lintText('Compute x^2 now', 'q').some((i) => i.message.includes('exponents'))).toBe(true);
+    expect(lintText('Volume in cm^{3} or (sum)^2 or 10^-13', 'q').some((i) => i.message.includes('exponents'))).toBe(true);
+    expect(lintText('Constant K_b and v_max', 'q').some((i) => i.message.includes('subscripts'))).toBe(true);
     expect(lintText('$5\\mathrm{kg}$', 'q').some((i) => i.message.includes('thin space'))).toBe(true);
     expect(lintText('$\\frac{1}{$', 'q').some((i) => i.level === 'error')).toBe(true);
+    expect(lintText('Unclosed $x + 1 math', 'q').some((i) => i.message.includes('unclosed'))).toBe(true);
+    expect(lintText('React with \\ce{Fe} now', 'q').some((i) => i.message.includes('wrap LaTeX commands'))).toBe(true);
     expect(lintText('Water is H2O', 'q').some((i) => i.message.includes('\\ce'))).toBe(true);
     expect(lintText('use sqrt(3) here', 'q').some((i) => i.message.includes('roots'))).toBe(true);
   });

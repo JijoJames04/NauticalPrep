@@ -424,7 +424,7 @@ review:
   reviewedOn: "2026-12-02"
   confidence: high
 ---
-**Q.** A bucket holds $48\,\mathrm{g}$ of NaOH, $56\,\mathrm{g}$ of $\ce{H2O}$ and $184\,\mathrm{g}$ of $\ce{H2SO4}$ (molar masses $40$, $18$ and $98$). The number of moles of NaOH is:
+**Q.** A bucket holds $48\,\mathrm{g}$ of $\ce{NaOH}$, $56\,\mathrm{g}$ of $\ce{H2O}$ and $184\,\mathrm{g}$ of $\ce{H2SO4}$ (molar masses $40$, $18$ and $98$). The number of moles of $\ce{NaOH}$ is:
 
 - A) $0.8$
 - B) $1.0$
@@ -435,7 +435,7 @@ review:
 
 **Solution:**
 1. Moles equal mass divided by molar mass.
-2. For NaOH use $48\,\mathrm{g}$ and $40\,\mathrm{g\,mol^{-1}}$.
+2. For $\ce{NaOH}$ use $48\,\mathrm{g}$ and $40\,\mathrm{g\,mol^{-1}}$.
 3. Compute: $$n=\dfrac{48}{40}=1.2\,\mathrm{mol}$$
 
 **Shortcut:** 48 over 40. Time saved: 5s
@@ -498,7 +498,7 @@ review:
   reviewedOn: "2026-12-02"
   confidence: high
 ---
-**Q.** In the same bucket ($48\,\mathrm{g}$ NaOH, $56\,\mathrm{g}$ $\ce{H2O}$, $184\,\mathrm{g}$ $\ce{H2SO4}$) the total number of moles of hydrogen atoms is about:
+**Q.** In the same bucket ($48\,\mathrm{g}$ $\ce{NaOH}$, $56\,\mathrm{g}$ $\ce{H2O}$, $184\,\mathrm{g}$ $\ce{H2SO4}$) the total number of moles of hydrogen atoms is about:
 
 - A) $11.00$
 - B) $11.18$
@@ -508,7 +508,7 @@ review:
 **Answer:** B
 
 **Solution:**
-1. Moles: NaOH $=1.2$ (1 H each), $\ce{H2O}=56/18=3.111$ (2 H each), $\ce{H2SO4}=184/98=1.878$ (2 H each).
+1. Moles: $\ce{NaOH}=1.2$ (1 H each), $\ce{H2O}=56/18=3.111$ (2 H each), $\ce{H2SO4}=184/98=1.878$ (2 H each).
 2. Hydrogen atoms: $1.2+2(3.111)+2(1.878)$.
 3. Compute: $$1.2+6.222+3.755=11.18\,\mathrm{mol}$$
 

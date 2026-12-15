@@ -294,7 +294,7 @@ review:
 
 **Solution:**
 1. $\ce{R-NO2 + 6[H] -> R-NH2 + 2H2O}$.
-2. Typical reagents are Sn/HCl or $\ce{H2}$/Ni.
+2. Typical reagents are $\ce{Sn}$/$\ce{HCl}$ or $\ce{H2}$/Ni.
 3. So the product is a primary amine.
 
 **Shortcut:** Nitro reduces to amino. Time saved: 5s

@@ -67,8 +67,27 @@ export function extractDisplayMath(lines: string[]): { plain: string[]; math: st
 }
 
 function splitTitle(content: string): { title: string; explain: string } {
-  const i = content.indexOf(': ');
-  if (i > 0 && i < 60) return { title: content.slice(0, i).trim(), explain: content.slice(i + 2).trim() };
+  let inMath = false;
+  let inDisplay = false;
+  for (let i = 0; i < content.length - 1 && i < 60; i++) {
+    const ch = content[i]!;
+    if (ch === '\\' && content[i + 1] === '$') {
+      i++;
+      continue;
+    }
+    if (ch === '$') {
+      if (!inMath && content[i + 1] === '$') {
+        inDisplay = !inDisplay;
+        i++;
+        continue;
+      }
+      if (!inDisplay) inMath = !inMath;
+      continue;
+    }
+    if (!inMath && !inDisplay && ch === ':' && content[i + 1] === ' ' && i > 0) {
+      return { title: content.slice(0, i).trim(), explain: content.slice(i + 2).trim() };
+    }
+  }
   const end = content.endsWith(':') ? content.slice(0, -1) : content;
   return { title: end.trim(), explain: '' };
 }

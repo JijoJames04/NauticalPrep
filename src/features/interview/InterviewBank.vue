@@ -121,7 +121,7 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
             <span class="chip">{{ askedWord[it.asked] }}</span>
             <span v-if="!it.reviewed" class="chip text-warn">not yet reviewed</span>
           </div>
-          <h2 class="text-lg font-bold leading-snug"><MathText v-if="it.question.includes('$')" :text="it.question" /><template v-else>{{ it.question }}</template></h2>
+          <h2 class="min-w-0 text-lg font-bold leading-snug"><MathText :text="it.question" /></h2>
           <div class="flex flex-wrap items-center gap-2">
             <button type="button" class="btn btn-primary min-h-10" :aria-expanded="open.has(it.id)" :aria-controls="`a-${it.id}`" @click="toggleOpen(it.id)">
               {{ open.has(it.id) ? 'Hide answer' : practice ? 'Reveal answer' : 'Show answer' }}
@@ -144,23 +144,23 @@ const askedWord = { often: 'Asked often', sometimes: 'Asked sometimes', rarely: 
             </template>
           </section>
           <RouteMap v-if="it.route" :route="it.route" :reveal="true" class="min-w-0 max-w-3xl" />
-          <section aria-label="Key points" class="rounded-xl border-2 border-accent bg-accent-soft p-3">
+          <section aria-label="Key points" class="min-w-0 rounded-xl border-2 border-accent bg-accent-soft p-3">
             <h3 class="font-bold">What the examiner listens for</h3>
             <ul class="mt-1 grid list-disc gap-1 ps-5">
               <li v-for="(k, ki) in it.keyPoints" :key="ki"><MathText :text="k" /></li>
             </ul>
           </section>
-          <section v-if="it.followUps.length" aria-label="Likely follow-up questions">
+          <section v-if="it.followUps.length" class="min-w-0" aria-label="Likely follow-up questions">
             <h3 class="font-bold">Likely follow-ups</h3>
             <ul class="mt-1 grid list-disc gap-1 ps-5 text-muted">
               <li v-for="(f, fi) in it.followUps" :key="fi"><MathText :text="f" /></li>
             </ul>
           </section>
-          <aside v-if="it.tip" class="rounded-xl border-2 border-warn bg-warn-soft p-3" aria-label="Delivery tip">
+          <aside v-if="it.tip" class="min-w-0 rounded-xl border-2 border-warn bg-warn-soft p-3" aria-label="Delivery tip">
             <p class="font-bold">Tip</p>
             <p class="mt-1"><MathText :text="it.tip" /></p>
           </aside>
-          <p class="text-xs text-muted">Source: {{ it.source }}</p>
+          <p class="min-w-0 text-xs text-muted">Source: <MathText :text="it.source" /></p>
         </div>
       </li>
     </ul>

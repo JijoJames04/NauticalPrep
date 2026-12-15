@@ -58,7 +58,7 @@ review:
 **Q.** ___ is an example of heterolytic bond cleavage.
 
 - A) dissociation of molecular chlorine
-- B) dissociation of HCl to $\ce{H+}$ and $\ce{Cl-}$
+- B) dissociation of $\ce{HCl}$ to $\ce{H+}$ and $\ce{Cl-}$
 - C) dissociation of R-O-O-R to two oxygen free radicals
 - D) dissociation of $\ce{H2}$ to two hydrogen free radicals
 

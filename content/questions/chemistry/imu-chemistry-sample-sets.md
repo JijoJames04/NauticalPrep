@@ -2406,7 +2406,7 @@ review:
 2. So $K_b=\Delta T_b/m$.
 3. Molality is used because it does not change with temperature, as it depends on mass and not volume.
 
-**Shortcut:** K_b = change in boiling point over molality. Time saved: 5s
+**Shortcut:** $K_b$ = change in boiling point over molality. Time saved: 5s
 
 **Mistake:** Picking a look-alike option.
 
@@ -2442,7 +2442,7 @@ review:
 2. It depends only on the solvent, on its freezing point and enthalpy of fusion.
 3. It does not depend on the solute.
 
-**Shortcut:** K_f belongs to the solvent. Time saved: 5s
+**Shortcut:** $K_f$ belongs to the solvent. Time saved: 5s
 
 **Mistake:** Picking a look-alike option.
 

@@ -1287,7 +1287,7 @@ review:
 3. Result:
     $$8\pi\,\text{cm/s}$$
 
-**Shortcut:** v_max = Aω. time saved: 15s
+**Shortcut:** $v_{\max} = A\omega$. time saved: 15s
 
 **Mistake:** Using T in place of 2π/T.
 

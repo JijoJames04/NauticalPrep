@@ -987,7 +987,7 @@ review:
 1. Substitute the options.
 2. For $x=4$:
     $$3(16)-7(4)-20=48-28-20=0$$
-3. So 4 is a root (the other root is $-\tfrac53$).
+3. So $4$ is a root; the other root is $-\tfrac53$.
 
 **Shortcut:** Test the options before using the formula. time saved: 20s
 

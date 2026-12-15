@@ -97,7 +97,7 @@ const jump = (id: string) => {
           </button>
 
           <div v-if="open.has(r.id) && sol" class="grid min-w-0 gap-4 border-t border-line p-4">
-            <div class="max-w-prose"><MathText :text="q.text" as="div" /></div>
+            <div class="min-w-0 max-w-prose"><MathText :text="q.text" as="div" /></div>
             <div v-if="q.figure || q.route" class="grid min-w-0 max-w-3xl gap-3">
               <QuestionFigure v-if="q.figure" :figure="q.figure" />
               <RouteMap v-if="q.route" :route="q.route" :reveal="true" />
@@ -113,28 +113,27 @@ const jump = (id: string) => {
             </ul>
             <p v-if="r.status === 'unattempted'" class="text-sm text-muted">You did not answer this question.</p>
 
-            <section aria-label="Step-by-step solution">
+            <section aria-label="Step-by-step solution" class="min-w-0">
               <h3 class="mb-2 font-bold">Solution, step by step</h3>
               <div v-if="sol.figure" class="mb-3 max-w-3xl"><QuestionFigure :figure="sol.figure" /></div>
               <ol class="grid gap-3">
-                <li v-for="(s, i) in sol.steps" :key="i" class="rounded-xl border border-line bg-surface-2 p-3">
-                  <p class="font-semibold"><span class="num text-muted">{{ i + 1 }}.</span> {{ s.title }}</p>
-                  <p v-if="s.explain" class="mt-0.5 text-sm text-muted"><MathText :text="s.explain" /></p>
+                <li v-for="(s, i) in sol.steps" :key="i" class="min-w-0 rounded-xl border border-line bg-surface-2 p-3">
+                  <div class="min-w-0 leading-relaxed"><span class="font-semibold"><span class="num text-muted">{{ i + 1 }}.</span> <MathText :text="s.title" /></span><template v-if="s.explain">: <MathText :text="s.explain" /></template></div>
                   <div v-if="s.math" class="mt-1"><MathText :text="`$$${s.math}$$`" as="div" /></div>
                 </li>
               </ol>
             </section>
 
-            <aside v-if="sol.shortcut" class="rounded-xl border-2 border-accent bg-accent-soft p-3" aria-label="Faster method">
+            <aside v-if="sol.shortcut" class="min-w-0 rounded-xl border-2 border-accent bg-accent-soft p-3" aria-label="Faster method">
               <p class="font-bold">⚡ Faster method <span v-if="sol.shortcut.timeSavedSeconds" class="num inline-block whitespace-nowrap font-normal text-muted">· saves about {{ sol.shortcut.timeSavedSeconds }} s</span></p>
               <p class="mt-1"><MathText :text="sol.shortcut.explain" /></p>
               <div v-if="sol.shortcut.math"><MathText :text="`$$${sol.shortcut.math}$$`" as="div" /></div>
             </aside>
-            <aside v-if="sol.mistake" class="rounded-xl border-2 border-warn bg-warn-soft p-3" aria-label="Common mistake">
+            <aside v-if="sol.mistake" class="min-w-0 rounded-xl border-2 border-warn bg-warn-soft p-3" aria-label="Common mistake">
               <p class="font-bold">⚠ Common mistake</p>
               <p class="mt-1"><MathText :text="sol.mistake" /></p>
             </aside>
-            <p class="text-xs text-muted">Source: {{ sol.source }}</p>
+            <p class="min-w-0 text-xs text-muted">Source: <MathText :text="sol.source" /></p>
           </div>
         </article>
       </div>

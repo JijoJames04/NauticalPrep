@@ -314,7 +314,7 @@ review:
 3. Result:
     $$\dfrac{dV}{dt}=80\pi\,\text{cm}^{3}/\text{s}$$
 
-**Shortcut:** Keep the minus sign on dh/dt. time saved: 30s
+**Shortcut:** Keep the minus sign on $\dfrac{dh}{dt}$. time saved: 30s
 
 **Mistake:** Dropping the minus sign and getting $208\pi$.
 
